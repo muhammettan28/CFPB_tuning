@@ -35,7 +35,7 @@ python scripts/revision/verify_results.py --output /tmp/cfpb-review-comparisons.
 ```
 
 The replay output directory must not already exist. No GPU, neural weights,
-model registry is required. Replay verifies 404 source
+or model registry is required. Replay verifies 404 source
 hashes and recomputes nine complete result tables from the supplied predictions
 and timings, including 10,000-draw paired group-bootstrap intervals. It compares
 row identities, row order and numeric cells with the recorded tables at absolute
@@ -107,9 +107,8 @@ that recorded code hashes remain verifiable. Use the maintained entry points in
 `scripts/revision/` to run commands. Written protocols in `protocols/` and per-run
 metadata document the experimental conditions; their recorded path prefixes are
 resolved as above.
-Execution-time plan bytes are preserved in
-`experiments/provenance/execution_plans/`; the method descriptions in `protocols/`
-are separate from those source-identity records.
+The method descriptions are in `protocols/`. Machine-readable configurations
+and per-run source/configuration hashes identify the executed settings.
 
 ## Repeat model execution
 

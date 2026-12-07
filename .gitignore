@@ -52,7 +52,7 @@ logs/
 *.lock
 .~lock.*#
 
-# Retired author-only planning documents.
+# Local planning records.
 /METHODOLOGY_AND_ROADMAP.md
 **/GPU_RUN_STATUS.md
 **/REF14_BASELINE_STATUS.md
@@ -63,13 +63,13 @@ logs/
 **/REVISION_PROGRESS.md
 REVISION_PAPER.zip
 
-# Retired preparation-only author reports.
+# Local preparation reports.
 /analysis/gpu_preparation/CPU_PREPARATION_VALIDATION.json
 /analysis/literature/REF14_VALIDATION.json
 /analysis/literature/REF14_MANUSCRIPT_CHANGES.diff
 /analysis/revision_v1/PDF_VALIDATION.json
 
-# Local manuscript preparation and author-only audit records.
+# Local document checks.
 /analysis/document_labels/manuscript.labels
 /analysis/document_labels/supplementary_material.labels
 /analysis/gpu_execution/CPU_EXECUTION_TESTS.txt
@@ -106,3 +106,6 @@ REVISION_PAPER.zip
 /revizyon2.txt
 
 /templates/
+
+# Local execution planning records.
+/experiments/provenance/execution_plans/

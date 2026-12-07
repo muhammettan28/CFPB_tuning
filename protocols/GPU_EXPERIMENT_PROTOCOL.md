@@ -72,6 +72,6 @@ conditional 95% interval. Intervals exclude training/model-selection uncertainty
 and have no family-wise multiplicity adjustment.
 
 Results and source manifests are in `analysis/gpu_execution/`. The root README
-and `docs/REPRODUCIBILITY.md` provide CPU verification commands. Execution-time
-plan bytes are preserved under `experiments/provenance/execution_plans/`;
-recorded settings and outputs identify the conditions actually run.
+and `docs/REPRODUCIBILITY.md` provide CPU verification commands. Machine-readable
+configurations, per-run source hashes and recorded outputs identify the
+conditions actually run.

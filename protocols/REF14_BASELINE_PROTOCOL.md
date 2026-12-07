@@ -32,5 +32,5 @@ Monte Carlo draws between the two analyses.
 
 Machine-readable settings are in `configs/ref14_encoder_v1.json`. Refits and
 predictions are in `experiments/ref14_encoder_v1/`; metrics, paired contrasts and
-source manifests are in `analysis/ref14_encoder/`. The execution-time plan bytes
-are preserved under `experiments/provenance/execution_plans/`.
+source manifests are in `analysis/ref14_encoder/`. Machine-readable configurations
+and per-run source hashes identify the executed settings.
