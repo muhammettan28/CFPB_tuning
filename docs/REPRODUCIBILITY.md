@@ -35,7 +35,7 @@ python scripts/revision/verify_results.py --output /tmp/cfpb-review-comparisons.
 ```
 
 The replay output directory must not already exist. No GPU, neural weights,
-model registry or manuscript files are required. Replay verifies 404 source
+model registry is required. Replay verifies 404 source
 hashes and recomputes nine complete result tables from the supplied predictions
 and timings, including 10,000-draw paired group-bootstrap intervals. It compares
 row identities, row order and numeric cells with the recorded tables at absolute
@@ -82,7 +82,7 @@ variants and every class, reconstructs all 10,000 paired group-bootstrap draws
 for each of the eleven panels and the joint input-length analysis, and checks
 all reported metrics and paired intervals at absolute tolerance 1e-12. It also
 writes direct QLoRA-versus-encoder contrasts at 1,500 characters. The verification
-reads scientific evidence only; no manuscript files or model registry are needed.
+reads the supplied predictions and statistical evidence; no model registry is needed.
 
 The additional comparisons use matched 500-character numerical sparse refits.
 These differ from the primary sparse predictions on one (10k) or two (full-pool)

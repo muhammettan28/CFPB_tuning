@@ -13,7 +13,7 @@ their fitting populations and are excluded from the primary model ranking.
 | `experiments/ref14_encoder_v1/` | Separate reference [14] encoder-parameter sensitivity |
 | `experiments/tfidf_revision_v1/` | Both sparse training budgets, all 48 candidates per budget, fitted sparse objects and predictions |
 | `analysis/` | Result tables, statistical comparisons, data/tokenizer audits and frozen selection manifests |
-| `dataset/` | Original data/splits and corrected `revision_v1/` selections/evaluation data |
+| `dataset/` | Source data, screened `revision_v1/` allocations and `classifier_study_v2/` training selections |
 | `configs/` | Frozen plans, signatures and model-registry template |
 | `scripts/studies/` | Classifier budget/input experiments and saved-prediction verification |
 | `scripts/revision/` | Experiment execution, analysis and result-verification tools |
@@ -36,7 +36,7 @@ python scripts/revision/verify_results.py --output /tmp/cfpb-review-comparisons.
 ```
 
 The replay output directory must not already exist. No neural weights, local
-model registry, GPU, original-paper directory or source ODT is needed. Replay
+model registry or GPU is needed. Replay
 verifies 404 source hashes and recomputes nine complete result tables, including
 10,000-draw paired intervals. The comparison check independently reconstructs
 the implementation costs and zero-shot protocol comparisons.
@@ -56,7 +56,7 @@ input audits and numerical sparse controls.
 Neural weights, optimizer states, downloaded models and runtime caches stay local;
 predictions, numeric results, settings, validation search records and recorded
 code/environment evidence are included. Replaying saved results does not rerun
-training. Manuscript preparation files are not needed for these checks.
+training.
 
 Code, data selections, configurations, saved predictions and results are shared at
 https://github.com/muhammettan28/CFPB_tuning. Start with the root

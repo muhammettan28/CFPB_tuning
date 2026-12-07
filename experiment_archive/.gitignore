@@ -1,4 +1,4 @@
-# Version only the audited evidence snapshot; leave runtime/draft files local.
+# Version the recorded scientific evidence; exclude runtime scratch files.
 *
 !*/
 !.gitignore

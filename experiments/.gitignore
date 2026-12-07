@@ -1,4 +1,4 @@
-# Version only the audited evidence snapshot; leave runtime/draft files local.
+# Version the recorded scientific evidence; exclude runtime scratch files.
 *
 !*/
 !.gitignore
@@ -1659,7 +1659,6 @@
 !/provenance/layout_before_2026_10_26/scripts/test_ref14_baselines.py
 !/provenance/layout_before_2026_10_26/scripts/trace_source_archive.py
 !/provenance/layout_before_2026_10_26/scripts/tune_revision_tfidf.py
-!/provenance/layout_before_2026_10_26/scripts/validate_revision_study.py
 !/provenance/layout_before_2026_10_26/scripts/verify_model_downloads.py
 !/ref14_encoder_v1/evaluation/bert/seed_42/1_subset_balanced_250_predictions.csv.gz
 !/ref14_encoder_v1/evaluation/bert/seed_42/1_subset_balanced_500_predictions.csv.gz
