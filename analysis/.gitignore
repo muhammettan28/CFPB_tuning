@@ -112,3 +112,10 @@
 !/postprocessing/protocol_comparison_evidence.json
 !/postprocessing/tokenization_path_audit.json
 !/postprocessing/cpu_inference_precision_check.json
+
+# Completed classifier budget, sample-selection and input-length evidence.
+!/classifier_study_v2/results/*.json
+!/classifier_study_v2/results/*.csv
+!/classifier_study_v2/results/*.npz
+!/classifier_study_v2/pinned_input_audits/*/AUDIT.json
+!/classifier_study_v2/pinned_input_audits/*/*.csv.gz

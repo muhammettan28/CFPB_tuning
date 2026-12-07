@@ -1,0 +1,77 @@
+{
+  "all_additional_fitting_selections_covered": true,
+  "artifact": {
+    "commit": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "repo_id": "meta-llama/Llama-3.1-8B-Instruct",
+    "snapshot": "/home/tan/.cache/huggingface/hub/models--meta-llama--Llama-3.1-8B-Instruct/snapshots/0e9e39f249a16976918f6564b8830bc894c89659"
+  },
+  "audit_code_sha256": "862a3fbee0c78adbbbf2e657b51e5d2068593824fdff11c1d0b665801b28902a",
+  "conditions": [
+    {
+      "condition": "chars500_tokens512",
+      "rows": {
+        "internal_test": 15428,
+        "train": 40180,
+        "validation": 2000
+      },
+      "separation": [
+        {
+          "left": "train",
+          "right": "validation",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "train",
+          "right": "internal_test",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "validation",
+          "right": "internal_test",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "train",
+          "right": "benchmark",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "validation",
+          "right": "benchmark",
+          "shared_token_keys": 0
+        }
+      ],
+      "token_clipping": {
+        "internal_test": 0,
+        "train": 0,
+        "validation": 0
+      },
+      "token_keys_spanning_internal_groups": 0
+    }
+  ],
+  "gpu_used": false,
+  "model": "llama",
+  "neural_weights_loaded": false,
+  "old_input_key_sha256": "540fe4e1a47394bc710589432d836c19ab5859b4a001973cb590f4d07d23ffca",
+  "output_sha256": {
+    "chars500_tokens512_internal_test.csv.gz": "43ff05285be405576ad3147d179d55d1040a11d915e02eba71e839126432cb15",
+    "chars500_tokens512_train.csv.gz": "3000f0c18a1ed874009723b6f57387123ddccc1bbbf9e8aedd939edde60c239a",
+    "chars500_tokens512_validation.csv.gz": "1a233dda9030d3541ebc6194e22efea957310404eedb77df9f11da6666576d9b"
+  },
+  "passed": true,
+  "plan_sha256": "96cc5831bb339947f76d782c47573ff23aacb0976fa03160a2bba75548642217",
+  "prior_audit_sha256": "27d09b882e6eb307e5580f92dc6073642ce96084b54610d43fd381d253aa152b",
+  "prompt_code_sha256": "239916b15316dc1453c0760183c8af9c36f32956a03bfedc6fead8820d21cb74",
+  "sft_completion_boundaries_checked": true,
+  "tokenizer_files_sha256": {
+    "config.json": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+    "generation_config.json": "189fb0c0d7fd8a527db217c0a60a0e013f0394cd8800f9697a666a9e75e5f7fd",
+    "model.safetensors.index.json": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b",
+    "original/params.json": "b15b6b31b2043c0400b028ecc25c8946e21d76ac260e9ac6a357ed8727c8865f",
+    "original/tokenizer.model": "82e9d31979e92ab929cd544440f129d9ecd797b69e327f80f17e1c50d5551b55",
+    "special_tokens_map.json": "6f38c73729248f6c127296386e3cdde96e254636cc58b4169d3fd32328d9a8ec",
+    "tokenizer.json": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+    "tokenizer_config.json": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424"
+  },
+  "transformers": "4.57.6"
+}

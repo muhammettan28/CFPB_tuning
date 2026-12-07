@@ -1,0 +1,11 @@
+{
+  "controlled_latency": false,
+  "processes": [
+    {
+      "permitted_desktop_context": true,
+      "pid": 13968,
+      "process": "/usr/bin/warp-terminal",
+      "used_memory_mib": "203"
+    }
+  ]
+}

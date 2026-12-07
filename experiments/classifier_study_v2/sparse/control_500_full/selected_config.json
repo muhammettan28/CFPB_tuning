@@ -1,0 +1,37 @@
+{
+  "candidate_id": 0,
+  "case": {
+    "chars": 500,
+    "comparison": "environment_control",
+    "existing_selected_config": "experiments/tfidf_revision_v1/budget_full/selected_config.json",
+    "id": "control_500_full",
+    "selection": "full"
+  },
+  "config": {
+    "C": 4.0,
+    "class_weight": null,
+    "max_features": 200000,
+    "min_df": 5,
+    "ngram_max": 2
+  },
+  "evaluation_input_chars": 500,
+  "fitting_input_chars": 500,
+  "plan_sha256": "96cc5831bb339947f76d782c47573ff23aacb0976fa03160a2bba75548642217",
+  "reused_control_configuration": {
+    "path": "experiments/tfidf_revision_v1/budget_full/selected_config.json",
+    "sha256": "e794b8df01ad33a2f442c37cc37659e86647b2a525ae8f91c109e16196bdd8d7"
+  },
+  "search_elapsed_seconds": 42.51927590399282,
+  "test_opened_during_search": false,
+  "train_rows": 120502,
+  "validation_metrics": {
+    "accuracy": 0.8685,
+    "macro_f1": 0.8362903760114049,
+    "n": 2000,
+    "weighted_f1": 0.8663378127923154
+  },
+  "validation_predictions_sha256": "08b56a2ea6c99ec4596f892e4bf5b7da728a5c75bbb04430f2b692ff556c1566",
+  "validation_rows": 2000,
+  "validation_search_sha256": "45148bb226c6550512d6122cb50adc14c66f8268ffd8721599960c2968cdaa50",
+  "vocabulary_fit_on_training_only": true
+}

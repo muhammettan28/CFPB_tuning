@@ -1,0 +1,163 @@
+{
+  "all_additional_fitting_selections_covered": true,
+  "artifact": {
+    "commit": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+    "repo_id": "FacebookAI/roberta-base",
+    "snapshot": "/home/tan/.cache/huggingface/hub/models--FacebookAI--roberta-base/snapshots/e2da8e2f811d1448a5b465c236feacd80ffbac7b"
+  },
+  "audit_code_sha256": "862a3fbee0c78adbbbf2e657b51e5d2068593824fdff11c1d0b665801b28902a",
+  "conditions": [
+    {
+      "condition": "chars500_tokens512",
+      "rows": {
+        "internal_test": 15428,
+        "train": 40180,
+        "validation": 2000
+      },
+      "separation": [
+        {
+          "left": "train",
+          "right": "validation",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "train",
+          "right": "internal_test",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "validation",
+          "right": "internal_test",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "train",
+          "right": "benchmark",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "validation",
+          "right": "benchmark",
+          "shared_token_keys": 0
+        }
+      ],
+      "token_clipping": {
+        "internal_test": 0,
+        "train": 0,
+        "validation": 0
+      },
+      "token_keys_spanning_internal_groups": 0
+    },
+    {
+      "condition": "chars1500_tokens512",
+      "rows": {
+        "internal_test": 15428,
+        "train": 10000,
+        "validation": 2000
+      },
+      "separation": [
+        {
+          "left": "train",
+          "right": "validation",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "train",
+          "right": "internal_test",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "validation",
+          "right": "internal_test",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "train",
+          "right": "benchmark",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "validation",
+          "right": "benchmark",
+          "shared_token_keys": 0
+        }
+      ],
+      "token_clipping": {
+        "internal_test": 0,
+        "train": 0,
+        "validation": 0
+      },
+      "token_keys_spanning_internal_groups": 0
+    },
+    {
+      "condition": "charsfull_tokens512",
+      "rows": {
+        "internal_test": 15428,
+        "train": 10000,
+        "validation": 2000
+      },
+      "separation": [
+        {
+          "left": "train",
+          "right": "validation",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "train",
+          "right": "internal_test",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "validation",
+          "right": "internal_test",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "train",
+          "right": "benchmark",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "validation",
+          "right": "benchmark",
+          "shared_token_keys": 0
+        }
+      ],
+      "token_clipping": {
+        "internal_test": 130,
+        "train": 112,
+        "validation": 18
+      },
+      "token_keys_spanning_internal_groups": 0
+    }
+  ],
+  "gpu_used": false,
+  "model": "roberta",
+  "neural_weights_loaded": false,
+  "old_input_key_sha256": "02dc4c5d20befe16e501adb21c0a933154eb1201917edd18e4508a51cdf48a7b",
+  "output_sha256": {
+    "chars1500_tokens512_internal_test.csv.gz": "f9995f708d8a82ac751daffa48024df56df423f5e69ea39c7fc4fcd3af26afb0",
+    "chars1500_tokens512_train.csv.gz": "0b4b2cd12032efcffb108ff4009cfb4bf4a3e028aba5ecc4ab5a47dc4a16234b",
+    "chars1500_tokens512_validation.csv.gz": "7089a00fb17255289e0e24c58fb4736fb5284672a92d2aaa9310a2ba48336d0e",
+    "chars500_tokens512_internal_test.csv.gz": "28741ec9953b9bd87bbf313565cddc60a8bccb207c4de70e3cd3e570b0b2fa24",
+    "chars500_tokens512_train.csv.gz": "3f1bfb116de3eee152807fbbc24646ef5626c2b83c1b9adb8cd23afcb030e0d6",
+    "chars500_tokens512_validation.csv.gz": "d002e6ede6bf5a1fa485316ae84bb8384aac88103867c2d6859d33ffac54523e",
+    "charsfull_tokens512_internal_test.csv.gz": "05172aec76c81c5986e605a345bbb25691eb9172b33d1e6cc544b8322023a184",
+    "charsfull_tokens512_train.csv.gz": "4adc6ff83b13818745512995c0700b7603b75ffd8619aa6a7f295f56eadfeeeb",
+    "charsfull_tokens512_validation.csv.gz": "9764678960c51df3b0b89f27b775367daf2d1c4d4166d234f9ae6d9e4853a5bb"
+  },
+  "passed": true,
+  "plan_sha256": "96cc5831bb339947f76d782c47573ff23aacb0976fa03160a2bba75548642217",
+  "prior_audit_sha256": "456cdd50682a5178eed72e1948616e594fe0b3f955daba533ce14a19ad0c9ce9",
+  "prompt_code_sha256": "239916b15316dc1453c0760183c8af9c36f32956a03bfedc6fead8820d21cb74",
+  "sft_completion_boundaries_checked": false,
+  "tokenizer_files_sha256": {
+    "config.json": "ef0185e2aae6e06c5f105a285006952c340e20c7dbf43c86ec82601b13fc45e9",
+    "dict.txt": "2c31c5b236661067fe8626775eb995ef5fe808ac87d2ad4a6ddbef68550f5cc6",
+    "merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+    "tokenizer.json": "847bbeab6174d66a88898f729d52fa8d355fafe1bea101cf960dd404581df70e",
+    "tokenizer_config.json": "994f46754c5bf4014f1aa92d34b1374319c3a6b3f702105cd5b742beaecd18ce",
+    "vocab.json": "9e7f63c2d15d666b52e21d250d2e513b87c9b713cfa6987a82ed89e5e6e50655"
+  },
+  "transformers": "4.57.6"
+}

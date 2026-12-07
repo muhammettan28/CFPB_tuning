@@ -1,0 +1,25 @@
+{
+  "actual_train_rows": 5000,
+  "actual_validation_rows": 2000,
+  "best_checkpoint": "/home/tan/Documents/GitHub/CFPB_tuning/experiments/classifier_study_v2/neural/budget_5000/llama/seed_42/checkpoints/checkpoint-600",
+  "optimization_seed": 42,
+  "training_metrics": {
+    "epoch": 2.0,
+    "total_flos": 7.536585859429171e+16,
+    "train_loss": 0.05085670279142575,
+    "train_runtime": 12828.0713,
+    "train_samples_per_second": 0.78,
+    "train_steps_per_second": 0.049
+  },
+  "training_seconds": 12828.17255181598,
+  "validation_metrics": {
+    "epoch": 2.0,
+    "eval_entropy": 2.6215084844231606,
+    "eval_loss": 0.04786951094865799,
+    "eval_mean_token_accuracy": 0.9838933087289333,
+    "eval_num_tokens": 1664396.0,
+    "eval_runtime": 705.79,
+    "eval_samples_per_second": 2.834,
+    "eval_steps_per_second": 2.834
+  }
+}

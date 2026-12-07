@@ -1,0 +1,26 @@
+{
+  "actual_train_rows": 10000,
+  "actual_validation_rows": 2000,
+  "candidate": {
+    "candidate_id": 4,
+    "epochs": 3,
+    "learning_rate": 3e-05
+  },
+  "optimization_seed": 42,
+  "training_metrics": {
+    "epoch": 3.0,
+    "total_flos": 1258280291914560.0,
+    "train_loss": 0.4577575454711914,
+    "train_runtime": 148.4367,
+    "train_samples_per_second": 202.106,
+    "train_steps_per_second": 12.632
+  },
+  "training_seconds": 148.51084083199385,
+  "validation_metrics": {
+    "accuracy": 0.84,
+    "macro_f1": 0.7957491504543643,
+    "n": 2000,
+    "off_label_count": 0,
+    "weighted_f1": 0.8378149883172566
+  }
+}

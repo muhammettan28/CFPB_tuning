@@ -1,0 +1,35 @@
+{
+  "completed": true,
+  "completed_utc": "2026-12-01T04:19:35.029151+00:00",
+  "files_sha256": {
+    "FIT.json": "e48bdb9ebdebecd1c1b202b04403bff52c9dcc6d87916b23f870562c7f8c8367",
+    "base_snapshot_files.sha256.json": "4a550708347868fc3f15a0aee3c67c37bed64c9363aac36d025c2dd347cb7f7d",
+    "best_adapter/README.md": "eb9ebf64ed57c42683d5ebd9de08c1cab1a942b5e543bf1eaf0005222b7019a8",
+    "best_adapter/adapter_config.json": "ebbf885952bdce1eef2bbf55fcead01640a946647e8bea12683659f4c59c1c0f",
+    "best_adapter/adapter_model.safetensors": "a0ee959136293d723048e770eb67e8aebecee77548a4c0fc8af648f65b056df6",
+    "best_adapter/chat_template.jinja": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65",
+    "best_adapter/special_tokens_map.json": "1b1835caa5b4d70acaa210fa222b0036f1882f9525c4660fd4810fb3e1e40ff8",
+    "best_adapter/tokenizer.json": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+    "best_adapter/tokenizer_config.json": "a6c116761af9f371c68fd4a2da6e3cf6b3a4b41148f38eca4047aecfccdb6403",
+    "best_adapter/training_args.bin": "551281ac551e9c14f6e8596f8d226536dcff2afdffd3d2c1b881bd81cff1e549",
+    "gpu_background.json": "0da2c49a014205339035c0819ef2a682054e9618bbaf0f558fdba7119879874e",
+    "pip_freeze.txt": "6557568c527455488f544be25f307407998818c9bc0c115cfbccb1d30858d2dc",
+    "run_metadata.json": "44fe6c82b93aaa777ed4f44f954eac158c750b20675af074db14230bf534a79f",
+    "runtime.json": "53dfbea5a63be78aa26b2259ca161a6d8d4f597c9690358f92e546c83879faa4",
+    "train_selection_manifest.csv": "822bb48a9834088082bf7279be74954a3022005102c87cf75fc92f38ed9b8df7",
+    "trainer_state.json": "242e93b2649ea42582059993e2ce7246c52b82a70942cb64acede75ed440e3bd",
+    "validation_selection_manifest.csv": "4f75a458ba807c8bc1ce46283dffde90f91a71d3dd0f45c2a25d6852f089835b"
+  },
+  "identity": {
+    "action": "qlora",
+    "case": {
+      "chars": 500,
+      "comparison": "learning_curve",
+      "id": "budget_5000",
+      "selection": "n5000_selection42"
+    },
+    "model": "llama",
+    "optimization_seed": 42,
+    "plan_sha256": "96cc5831bb339947f76d782c47573ff23aacb0976fa03160a2bba75548642217"
+  }
+}

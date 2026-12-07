@@ -1,0 +1,16 @@
+{
+  "case_id": "budget_1000",
+  "completed": true,
+  "files_sha256": {
+    "internal_test_predictions.csv.gz": "6e42f36ece6e6f3936e70c61d17181ce24fca6b6301de786366640df8c81d386",
+    "metrics.json": "2ff0bc21529b7fa4cd0f7f5cba3ded592565f04dedb08bd459fb7cc2be192fc0",
+    "selected_config.json": "7661c2f3f46cc5640a1138479dc3d41ab24fcff8225c21fed089309c0f11e0f3",
+    "selected_config.sha256": "8eadb5032370df60b7f8d3b2d628bcde8a2b51417b275d5116e3c877185b1857",
+    "train_selection_manifest.csv": "e260b0a4ffcbed5cb3c3f83d50fbabbf65b31854b7dfcc5078cd3c635abebdae",
+    "validation_parity.json": "737da10e965bca2c16080bc6bbae9cd09ac857fa649229cc0aa0c79179341a1e",
+    "validation_predictions.csv.gz": "4c4f2ba6b65243498b70f84181a5eb9552a17575f0ed5cc9d6b5cad1606d825e",
+    "validation_search.csv": "88131bc8cbfb574ed9e3aad7ee815181bb6dfbc821ebc620b905e3069f0bcae6",
+    "validation_selection_manifest.csv": "4f75a458ba807c8bc1ce46283dffde90f91a71d3dd0f45c2a25d6852f089835b"
+  },
+  "plan_sha256": "96cc5831bb339947f76d782c47573ff23aacb0976fa03160a2bba75548642217"
+}

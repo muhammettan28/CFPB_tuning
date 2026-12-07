@@ -1,0 +1,25 @@
+{
+  "actual_train_rows": 10000,
+  "actual_validation_rows": 2000,
+  "best_checkpoint": "/home/tan/Documents/GitHub/CFPB_tuning/experiments/classifier_study_v2/neural/selection_242/qwen/seed_42/checkpoints/checkpoint-1200",
+  "optimization_seed": 42,
+  "training_metrics": {
+    "epoch": 2.0,
+    "total_flos": 1.3508765471483904e+17,
+    "train_loss": 0.04650922417640686,
+    "train_runtime": 25016.4718,
+    "train_samples_per_second": 0.799,
+    "train_steps_per_second": 0.05
+  },
+  "training_seconds": 25017.890933874995,
+  "validation_metrics": {
+    "epoch": 2.0,
+    "eval_entropy": 1.8859809228181839,
+    "eval_loss": 0.04910121113061905,
+    "eval_mean_token_accuracy": 0.9830558087527752,
+    "eval_num_tokens": 2957758.0,
+    "eval_runtime": 689.822,
+    "eval_samples_per_second": 2.899,
+    "eval_steps_per_second": 2.899
+  }
+}

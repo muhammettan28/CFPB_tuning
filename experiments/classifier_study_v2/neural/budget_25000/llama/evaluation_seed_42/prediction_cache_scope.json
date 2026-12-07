@@ -1,0 +1,6 @@
+{
+  "rows": 15428,
+  "scope": "Within this fitted-checkpoint job only; exact token-input tuples.",
+  "timing_benchmark": false,
+  "unique_input_calls": 12099
+}

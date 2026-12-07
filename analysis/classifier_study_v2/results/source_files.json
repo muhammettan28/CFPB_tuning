@@ -1,0 +1,526 @@
+[
+  {
+    "path": "experiments/classifier_study_v2/sparse/control_500_n10000_selection42/internal_test_predictions.csv.gz",
+    "sha256": "99fdf3a7ac371ab2d248c41f48dca4a086d3d232dc3f1cecdc297d753779d7de",
+    "completion_path": "experiments/classifier_study_v2/sparse/control_500_n10000_selection42/COMPLETE.json",
+    "completion_sha256": "0b09068c930d8648dd8e6b078c87e7fb1fc33cde85f2bc12a3a8d758276e13a4"
+  },
+  {
+    "path": "experiments/classifier_study_v2/sparse/control_500_full/internal_test_predictions.csv.gz",
+    "sha256": "3187de297c3bde0fe2805aeab0a69e2fe1d17268e6aeb38197fcffd0ffd886ea",
+    "completion_path": "experiments/classifier_study_v2/sparse/control_500_full/COMPLETE.json",
+    "completion_sha256": "a2bbdee6c92baa5b8887efb4f82ec1c352ce5b5ddddc61b776491dd33ef21ea4"
+  },
+  {
+    "path": "experiments/classifier_study_v2/sparse/budget_1000/internal_test_predictions.csv.gz",
+    "sha256": "6e42f36ece6e6f3936e70c61d17181ce24fca6b6301de786366640df8c81d386",
+    "completion_path": "experiments/classifier_study_v2/sparse/budget_1000/COMPLETE.json",
+    "completion_sha256": "63f7f81758fad72a879b866920c6dc4ecdf8b565a6e0832388f33d99d43d073b"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/budget_1000/bert/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "3d79c207c31754dc031269699c05e417375cedba304539a3c7d155d0d15aeecd",
+    "completion_path": "experiments/classifier_study_v2/neural/budget_1000/bert/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "7c0941e747c96ffe136aa40322c896d527b67571a73227e3b81eba63e7695bfa"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/budget_1000/distilbert/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "d813367897cc8aa83f2567b5ab6e4b823f72d8fe3ec56a0d50dc8bf64457ec5c",
+    "completion_path": "experiments/classifier_study_v2/neural/budget_1000/distilbert/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "8b1293ab20ab5171268f52ae647800d2df6c1de335949060dd752dbfdf9c0153"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/budget_1000/roberta/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "0df6117cd582369c0437f3f49ede8b85bf4627298990f4ce05e37e297c9b010f",
+    "completion_path": "experiments/classifier_study_v2/neural/budget_1000/roberta/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "e8399a8ee3b73e782949a78cab83be0d0ecf9b1818fda3899587ff289b046c5f"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/budget_1000/qwen/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "9d16ee417c42946ed6f44cf1b8b11a9e827de06a4f3574a819ef366db6a66ee4",
+    "completion_path": "experiments/classifier_study_v2/neural/budget_1000/qwen/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "8f727f688815b20481fc2990efb62c0705d5ad3479d9a21df74c383bacda5e9e"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/budget_1000/llama/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "ad294acc46bbe0538cea56a46ef68cb5a7a0ed146f6a58d9f7fcd498a24e596b",
+    "completion_path": "experiments/classifier_study_v2/neural/budget_1000/llama/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "23af89d35255edb33ab2f7e7d0bbd0f8858b2a9ba5afc35bdbd49fa05bf4367a"
+  },
+  {
+    "path": "experiments/classifier_study_v2/sparse/budget_5000/internal_test_predictions.csv.gz",
+    "sha256": "d4fc87abca46474f3fbcef96b37c9da13e84a1dd9350da24f6cff105d209fff9",
+    "completion_path": "experiments/classifier_study_v2/sparse/budget_5000/COMPLETE.json",
+    "completion_sha256": "4ceb24ff7bef5a721daeca204482db69fa9c7f9434d97da02c0c993c9522d930"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/budget_5000/bert/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "43795a17018113cd77c323cbf830dd000eb7de464ae30b30618a47b9a0436d4d",
+    "completion_path": "experiments/classifier_study_v2/neural/budget_5000/bert/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "26bec11a451c327308c8333cd6c1b24c52473370fbf3fb939783ab4ef8a5f4f2"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/budget_5000/distilbert/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "6625cded2c73f258c42f57420a1f19ab3be87231fc31994d1bbe30d2440aed82",
+    "completion_path": "experiments/classifier_study_v2/neural/budget_5000/distilbert/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "7e0201a1fc2d3bd03209f0a6cd8c7fc4d73b2e450e63b4ca84803d6a7b796b80"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/budget_5000/roberta/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "56e2fd4514cb706dcdf5a4e06a835d6a63ef8ca87bb5f093e594c436750a40ee",
+    "completion_path": "experiments/classifier_study_v2/neural/budget_5000/roberta/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "3ab6ec044fadee59fdb7ab003a4efe6479e2c198fdee0dc67c9b845443d289c2"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/budget_5000/qwen/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "4b0ea08e70f3b37e5d1b5345278c2e85ea5d05da3013a34821a19b7043b75336",
+    "completion_path": "experiments/classifier_study_v2/neural/budget_5000/qwen/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "33e0fabbda8015d7ee15c2db822c1b61fc74fb53057718b2e0f459bf6bb02a42"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/budget_5000/llama/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "e71b699321421690cdcef984b78f7b63ebb09df6c09c30ab3f55612b9cc25de9",
+    "completion_path": "experiments/classifier_study_v2/neural/budget_5000/llama/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "fc7092439797b55a47be1d987f519c0eb7f480aa9d4c18e753a6bc99f5e3030c"
+  },
+  {
+    "path": "experiments/classifier_study_v2/sparse/budget_25000/internal_test_predictions.csv.gz",
+    "sha256": "9bdae8c8ce3930d3737ad843d95e13353fd8afffaf750ad388ae4a0a6b8a8869",
+    "completion_path": "experiments/classifier_study_v2/sparse/budget_25000/COMPLETE.json",
+    "completion_sha256": "a673c74b9ddc3b8f936d42096024a3a24070828826c0db8e0504bd972e30ed39"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/budget_25000/bert/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "136299dd6cea77ddcd4047594bc06016f25eb0be036c6b16a4d118408b6c80e6",
+    "completion_path": "experiments/classifier_study_v2/neural/budget_25000/bert/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "dbda809187b69948df8741b6aa7ba930640ad02ef78327de701694aa95657b9e"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/budget_25000/distilbert/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "45880b077c0f9c92cb8909f0820b0896b528902be11d8c36292ab778ff3ba760",
+    "completion_path": "experiments/classifier_study_v2/neural/budget_25000/distilbert/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "f95ce3e044c119b850878020d243e5a23cbe023d2a7fc8c2a980254cebf962ff"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/budget_25000/roberta/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "99a51a2ac902fbd89663eb776769545386c2f8a55bde5055076fa0191b19b88d",
+    "completion_path": "experiments/classifier_study_v2/neural/budget_25000/roberta/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "486d20896df6e8a436b12aba91350102832cb26b568e731b5560e67c36485074"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/budget_25000/qwen/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "5c77d7a5726b8c4d7ba55161309b60d309e683664552de6b5fd5bf89be3c4706",
+    "completion_path": "experiments/classifier_study_v2/neural/budget_25000/qwen/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "ea17ffe02ad4e11234fbf5c481868e0cdab872bdaf3e2fc4ac20112544f192c9"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/budget_25000/llama/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "e55faf1a45958e214db4be04bf8659a017e7a40e11b8e30ba24d0b3327fd1f8a",
+    "completion_path": "experiments/classifier_study_v2/neural/budget_25000/llama/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "5ab83e67883a14942940637d4a06fa12dc507ccd708ec9cc962db64f70a6923c"
+  },
+  {
+    "path": "experiments/classifier_study_v2/sparse/selection_142/internal_test_predictions.csv.gz",
+    "sha256": "c87893ffdb919fced83747c80ade699e6c8c1f4dbf640d8c8c196b37a8e9af4a",
+    "completion_path": "experiments/classifier_study_v2/sparse/selection_142/COMPLETE.json",
+    "completion_sha256": "982bd0e595ec6205b93aace33a3199c5c676ff5d73953db104978a4cb0d1659a"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/selection_142/bert/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "36896a849d4d47ae025f0f383a3e6618bad5611cce679dd49ada1463ca080d55",
+    "completion_path": "experiments/classifier_study_v2/neural/selection_142/bert/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "e1f0083c728a03aab931bfa694ec99dfb83f620b6e506b80f3c294b5390e3f82"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/selection_142/distilbert/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "aea9cf31dcc4c76e2b23ed46047010454094d0bc6647d39dd1ec1bbefe3d4591",
+    "completion_path": "experiments/classifier_study_v2/neural/selection_142/distilbert/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "87c1fca37241dea2bf5b00f4a4c2851651be1ee01f9db27fbc1c82f992d40cda"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/selection_142/roberta/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "131179a5b71cc48ef53eeef1a3784137321b5efee365236563842701858e5f8d",
+    "completion_path": "experiments/classifier_study_v2/neural/selection_142/roberta/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "97c6812791fb5545a4f38a0ac937a5843acc179e6dc6dc5a247638a49663ee51"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/selection_142/qwen/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "0a8781b71361b129a5d585029bf98b166bdc9317f62d1f13a98a3ec0c9247212",
+    "completion_path": "experiments/classifier_study_v2/neural/selection_142/qwen/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "83201a2c91a26c070b14b4913c5ea55dfcc08fbf3ca58897467e9b4a71032e6a"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/selection_142/llama/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "b67dd6665615568be218ff0fd4cfa765e8e94c3ee03a690623463ddcf5181c7c",
+    "completion_path": "experiments/classifier_study_v2/neural/selection_142/llama/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "266b04d575c6df90d756d12b56abcadc27b2c851f2603925962a9ecd42349a98"
+  },
+  {
+    "path": "experiments/classifier_study_v2/sparse/selection_242/internal_test_predictions.csv.gz",
+    "sha256": "4484d3f42e2746f6b65457dab25b4d4c52de6487673ce977370ff11e68f8adc7",
+    "completion_path": "experiments/classifier_study_v2/sparse/selection_242/COMPLETE.json",
+    "completion_sha256": "a0b86dcd291519e5645f8dbaff58e8a96751a459781d0b96f2b061ffa5692815"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/selection_242/bert/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "9f504e5801747e13e8cfbb84223869b663409ec10c05697a1fea1a4389d89b08",
+    "completion_path": "experiments/classifier_study_v2/neural/selection_242/bert/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "402bd00d61d9ebac433b660429ccbe674dbce7616dd3412c95f1bfa85405ddaa"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/selection_242/distilbert/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "1f7fef67d1890be6bbb363f36e55763b0f34d51f014465cc1cd41b20df8687dc",
+    "completion_path": "experiments/classifier_study_v2/neural/selection_242/distilbert/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "78e166dd15def1a28798c32d39861e630de7144de7fa1d9f4e82eed2f8cabb9d"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/selection_242/roberta/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "3c4cca53c263f698d749e292021b9a75e3a543fd4d72bc865498bdf578f57236",
+    "completion_path": "experiments/classifier_study_v2/neural/selection_242/roberta/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "c3d18798d96a98d168befe3b8e8fcec9a972044f6ab121ee74e956e8ab7cf65a"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/selection_242/qwen/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "a50105c3c1dd9ea051e8800a1aba4e970f0f1f2807f0a8cb6c45a90a32635c9b",
+    "completion_path": "experiments/classifier_study_v2/neural/selection_242/qwen/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "be0cd4c4dd30deca37fa77d69020e094c17e488bd2768403407a7f9d49559e12"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/selection_242/llama/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "8a3dc0eabd39d213f36245aefdf46c417996ccebfea2a182f466e9767f72f9a9",
+    "completion_path": "experiments/classifier_study_v2/neural/selection_242/llama/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "cd5c6f515e80654b202b70cb300d830614732d0e882529b1a22b931f07818dfe"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/length_1500_n10000_selection42/bert/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "899ad6fddf839d3e0132612518fdaeb07fce7ebc9e77f4a3f044a3fe9f71636b",
+    "completion_path": "experiments/classifier_study_v2/neural/length_1500_n10000_selection42/bert/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "12cb4a8c78abd750318cb496f0ea446643903e4a9c1752c106cd85497edf04c7"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/length_1500_n10000_selection42/bert/evaluation_seed_43/internal_test_predictions.csv.gz",
+    "sha256": "b9425af6727ef270b5fd841c753e30a8aebc4379f4e57bd0093d7bc035c29d47",
+    "completion_path": "experiments/classifier_study_v2/neural/length_1500_n10000_selection42/bert/evaluation_seed_43/COMPLETE.json",
+    "completion_sha256": "848cceb7f46bf6dc4d4126f9edae848ede5a0472a72e146e7d8fbaa96e36f991"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/length_1500_n10000_selection42/bert/evaluation_seed_44/internal_test_predictions.csv.gz",
+    "sha256": "52bb5dc51b42eeed6dd5656afca7247da89b950722ad128011b6beef7950909a",
+    "completion_path": "experiments/classifier_study_v2/neural/length_1500_n10000_selection42/bert/evaluation_seed_44/COMPLETE.json",
+    "completion_sha256": "bc6403cb1316e34cddc43c5641bf7597b9ecf3ff46828e9703645b622131c176"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/length_1500_n10000_selection42/distilbert/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "d51e3103e82bf4077aa551c93d96046dba994aa0cb1f240c16718934a2c0cdec",
+    "completion_path": "experiments/classifier_study_v2/neural/length_1500_n10000_selection42/distilbert/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "58b966514634850f1208dc1f3853d1eeba4a76bd663c63f55031b952dc85c22d"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/length_1500_n10000_selection42/distilbert/evaluation_seed_43/internal_test_predictions.csv.gz",
+    "sha256": "ec47d57474e3bb58f367da0da08d17c3b7fb618fae79bdf6926bbae28ee118e2",
+    "completion_path": "experiments/classifier_study_v2/neural/length_1500_n10000_selection42/distilbert/evaluation_seed_43/COMPLETE.json",
+    "completion_sha256": "29ea689ba334db52c91a27796fb673e89e34e49d2434a77f716eec8cbfc86561"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/length_1500_n10000_selection42/distilbert/evaluation_seed_44/internal_test_predictions.csv.gz",
+    "sha256": "b1255e836ae4ab84d9145e917e0e630d93b1d5167490ffb98ce64119831b41f6",
+    "completion_path": "experiments/classifier_study_v2/neural/length_1500_n10000_selection42/distilbert/evaluation_seed_44/COMPLETE.json",
+    "completion_sha256": "9dc1c53707c358195090a90af6b6074c8e521e6574fdff4b558c2dec03e88ba4"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/length_1500_n10000_selection42/roberta/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "ebf3eeff73c9e37aadc95d30826ec00929742b4cfbb1c002c6de67d42679cc58",
+    "completion_path": "experiments/classifier_study_v2/neural/length_1500_n10000_selection42/roberta/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "52e0ee150b8fef645244a28981f62f706e85a2991193fce68bcbe7564c68a1f2"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/length_1500_n10000_selection42/roberta/evaluation_seed_43/internal_test_predictions.csv.gz",
+    "sha256": "57747766ea60f1695b3662eea3c8954c12182b5fdf757db5c457468f8370328d",
+    "completion_path": "experiments/classifier_study_v2/neural/length_1500_n10000_selection42/roberta/evaluation_seed_43/COMPLETE.json",
+    "completion_sha256": "af8d170646692bdda252b24052b61a7cd0cc037cdee9530e39b0850e6f81f0e2"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/length_1500_n10000_selection42/roberta/evaluation_seed_44/internal_test_predictions.csv.gz",
+    "sha256": "71f95a4514610895919d0c1f1f2d5f134f0610024e826c69eaf62a443f4605a1",
+    "completion_path": "experiments/classifier_study_v2/neural/length_1500_n10000_selection42/roberta/evaluation_seed_44/COMPLETE.json",
+    "completion_sha256": "a96b96dcb5117f258413f4bdf27c667bc6aee2cf288da9e355c0f9f823a41270"
+  },
+  {
+    "path": "experiments/classifier_study_v2/sparse/length_1500_n10000_selection42/internal_test_predictions.csv.gz",
+    "sha256": "d17ad2cdacc1b70417b0600dc0c5bb8adc2f82b50ede69dc938598aa2b381b38",
+    "completion_path": "experiments/classifier_study_v2/sparse/length_1500_n10000_selection42/COMPLETE.json",
+    "completion_sha256": "c8acd943ab9f4334f470e0cb24a806932c0b588ba73530ba110d99563b291bcd"
+  },
+  {
+    "path": "experiments/classifier_study_v2/sparse/length_1500_full/internal_test_predictions.csv.gz",
+    "sha256": "656354484378d66bdd7b19f9ec0d6d7b205fff8a94eb17e59a6ded91af8d1cd6",
+    "completion_path": "experiments/classifier_study_v2/sparse/length_1500_full/COMPLETE.json",
+    "completion_sha256": "fa3705ea53102941e6905bff96b034bd9e2435a0f14a2116986ec20f8bc87cf1"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/length_full_n10000_selection42/bert/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "ba8cd82423e8cf6624df0e0a4475ca5f18ec9e697b24d5b0ccc6a513817d6b74",
+    "completion_path": "experiments/classifier_study_v2/neural/length_full_n10000_selection42/bert/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "c67248e40841b8b1d2fa4f97b879744586ad4518385357bff3a47c6aa396e008"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/length_full_n10000_selection42/bert/evaluation_seed_43/internal_test_predictions.csv.gz",
+    "sha256": "056589bbb9abc92f082ccd51c649058672b0474ddd38c1f0d4178f9cb9a69ae2",
+    "completion_path": "experiments/classifier_study_v2/neural/length_full_n10000_selection42/bert/evaluation_seed_43/COMPLETE.json",
+    "completion_sha256": "ad698c1e0c631d3f9c0a5787d441209e31fb684cbeaea39f75437b375c9ee31e"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/length_full_n10000_selection42/bert/evaluation_seed_44/internal_test_predictions.csv.gz",
+    "sha256": "526b196d674fe1a26de73155053674ac6b0f6a5afff778453fc42b8e6f3d6939",
+    "completion_path": "experiments/classifier_study_v2/neural/length_full_n10000_selection42/bert/evaluation_seed_44/COMPLETE.json",
+    "completion_sha256": "ae026895060a87d310735bd4ad5edb458b070f5aeb5c115124613fd65c2072f2"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/length_full_n10000_selection42/distilbert/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "948729c8e0cd69d03d33d1d32fe368cadb39a9c88ca0099a89ddc9c75ecee324",
+    "completion_path": "experiments/classifier_study_v2/neural/length_full_n10000_selection42/distilbert/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "a166c7eddbeebf0fca707ee4cd020de6f20c7aec0f799ba74099e18ade7064f9"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/length_full_n10000_selection42/distilbert/evaluation_seed_43/internal_test_predictions.csv.gz",
+    "sha256": "935377aaca063db9005e4e71c993c7837490afca04e9ea03561d1bee9638bd7c",
+    "completion_path": "experiments/classifier_study_v2/neural/length_full_n10000_selection42/distilbert/evaluation_seed_43/COMPLETE.json",
+    "completion_sha256": "c2bec0ca2b6b08a91e99e217d9a1a41aef820e7679f69ecb630a2f2ad294ce0c"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/length_full_n10000_selection42/distilbert/evaluation_seed_44/internal_test_predictions.csv.gz",
+    "sha256": "14eefd39bf6c37759cc88e6ef154ea6405b83e124e87f936784ee5a259cf517c",
+    "completion_path": "experiments/classifier_study_v2/neural/length_full_n10000_selection42/distilbert/evaluation_seed_44/COMPLETE.json",
+    "completion_sha256": "497cb846e4d825f19972cadf897e42a07874fd4546fc446fea0c83b548fd101f"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/length_full_n10000_selection42/roberta/evaluation_seed_42/internal_test_predictions.csv.gz",
+    "sha256": "fa23d9f07f30107a0cce398995b14a3fbb2d8d350d3f5998f285d4294b558d4b",
+    "completion_path": "experiments/classifier_study_v2/neural/length_full_n10000_selection42/roberta/evaluation_seed_42/COMPLETE.json",
+    "completion_sha256": "f97e7e7d77adbf1a79870eab8286bd098db25272c00841d7494677fc6697b05e"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/length_full_n10000_selection42/roberta/evaluation_seed_43/internal_test_predictions.csv.gz",
+    "sha256": "3875d1fd01743c1f3eb6f1bd6de82963fd0375afb84e731fa1924ca057258034",
+    "completion_path": "experiments/classifier_study_v2/neural/length_full_n10000_selection42/roberta/evaluation_seed_43/COMPLETE.json",
+    "completion_sha256": "bc89cb1f589e35486c2c50b019259af81c0269ebb687ab183f2470cbdd2eb360"
+  },
+  {
+    "path": "experiments/classifier_study_v2/neural/length_full_n10000_selection42/roberta/evaluation_seed_44/internal_test_predictions.csv.gz",
+    "sha256": "6e7865767004142c3f7205b3d0d21b86d766a416bb8fe7786aa80ac41830d9b5",
+    "completion_path": "experiments/classifier_study_v2/neural/length_full_n10000_selection42/roberta/evaluation_seed_44/COMPLETE.json",
+    "completion_sha256": "a35eb6981b64e5b218ff49f4c261df1fa0f224940761930d0a8d3cd5e400b394"
+  },
+  {
+    "path": "experiments/classifier_study_v2/sparse/length_full_n10000_selection42/internal_test_predictions.csv.gz",
+    "sha256": "f48efae73cb88cc9fbfef4cb028a2781d68ff871a2070655973f01c218bde154",
+    "completion_path": "experiments/classifier_study_v2/sparse/length_full_n10000_selection42/COMPLETE.json",
+    "completion_sha256": "696ed8f41e2dd8108dc870a1eb7770c81ba98a2f77f219bcb2daed2e564c0e93"
+  },
+  {
+    "path": "experiments/classifier_study_v2/sparse/length_full_full/internal_test_predictions.csv.gz",
+    "sha256": "6751e576f4a93524b98f917b348b73e000ab58ca92b6dd70ab4b29e2cd5aa0a0",
+    "completion_path": "experiments/classifier_study_v2/sparse/length_full_full/COMPLETE.json",
+    "completion_sha256": "622ebebf3700659ab36874e841ca902f92dbe4407b452fb63411daa61d3a4c67"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/evaluate/qwen/base/suite/internal_test_predictions.csv.gz",
+    "sha256": "979780a87154380a45b47660146e0a84871ece8ba1dad23a87b3e07f6a901837",
+    "kind": "new_gpu_prediction"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/evaluate/qwen/42/suite/internal_test_predictions.csv.gz",
+    "sha256": "fec903421b937cad8488fc399060839b6dc53d95a5dec4ad29433fc79cfd5fe0",
+    "kind": "new_gpu_prediction"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/evaluate/qwen/43/suite/internal_test_predictions.csv.gz",
+    "sha256": "252da80f0868d95f626ccc0bfa6ee2b47ac3319afd7f042ab8936eacd043bd41",
+    "kind": "new_gpu_prediction"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/evaluate/qwen/44/suite/internal_test_predictions.csv.gz",
+    "sha256": "ec10f266e0f74342433c288024f8e8899edbf77ce876c9ca9ef804c3f4638af0",
+    "kind": "new_gpu_prediction"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/evaluate/llama/base/suite/internal_test_predictions.csv.gz",
+    "sha256": "46694c3f9eb8592ad326bb696488c99d0d7976abcd3bc0074c1edae584734ce9",
+    "kind": "new_gpu_prediction"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/evaluate/llama/42/suite/internal_test_predictions.csv.gz",
+    "sha256": "ec9b1f1e8e5d6fe0ae26f847cc602dfb9ccb2e4ea941c191390c9056e2e00627",
+    "kind": "new_gpu_prediction"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/evaluate/llama/43/suite/internal_test_predictions.csv.gz",
+    "sha256": "88b71fdc2095cccfd017d3549fe525bd69ba5a8fa95d77b3cc6a1decc83bfd4b",
+    "kind": "new_gpu_prediction"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/evaluate/llama/44/suite/internal_test_predictions.csv.gz",
+    "sha256": "d2f3c8ef5aa1200868f978760fd33a785d2517833f0b0219fcd7a82b5e22054c",
+    "kind": "new_gpu_prediction"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/evaluate/bert/42/suite/validation_inference_parity.json",
+    "sha256": "7b41c7b8c7884956605de106c9e63fad1a57ba6b9c1e64a1f601a1f9d1d5f782",
+    "kind": "encoder_validation_inference_parity"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/evaluate/bert/42/suite/internal_test_predictions.csv.gz",
+    "sha256": "bc1fe44501940803772ec3a0325ccb113a14cc7b9f60fafff76d0572f9ad45f1",
+    "kind": "new_gpu_prediction"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/evaluate/bert/43/suite/validation_inference_parity.json",
+    "sha256": "8bd3c7e7f1c1816dff04c0dfc2f88d553fa801a60ee5a1a334fbef0cd53306ce",
+    "kind": "encoder_validation_inference_parity"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/evaluate/bert/43/suite/internal_test_predictions.csv.gz",
+    "sha256": "70afbf0627e1585bc9e0393a2256653896871b2e1bfcba47e4e47c71b2a103c5",
+    "kind": "new_gpu_prediction"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/evaluate/bert/44/suite/validation_inference_parity.json",
+    "sha256": "c525e180c0090ee879ab25654fca14c8dde421418c6077b3fb428add6bec2e53",
+    "kind": "encoder_validation_inference_parity"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/evaluate/bert/44/suite/internal_test_predictions.csv.gz",
+    "sha256": "f45ec25d4ef33ac89a2c24a898a7b752f19a5f2e3e9da693c41697b0dc1bf246",
+    "kind": "new_gpu_prediction"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/evaluate/distilbert/42/suite/validation_inference_parity.json",
+    "sha256": "febe8817341ac65ed3e3c79d459e990cff3a4ff6d3e3c5cdc17d84820c6c9d9a",
+    "kind": "encoder_validation_inference_parity"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/evaluate/distilbert/42/suite/internal_test_predictions.csv.gz",
+    "sha256": "6ca1a0785e7e87c2083fd2c5bc7643edc9611532f2d17b2b889687828ce0496f",
+    "kind": "new_gpu_prediction"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/evaluate/distilbert/43/suite/validation_inference_parity.json",
+    "sha256": "42d036f1f7e4256e96bbd86eda6263cab21c6b6ecd1d6676a09c95dd58cf1374",
+    "kind": "encoder_validation_inference_parity"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/evaluate/distilbert/43/suite/internal_test_predictions.csv.gz",
+    "sha256": "ee83bf1f76cd2ffd98d818e28127fa7bb16618b0d14cbd6633188358b8b4a691",
+    "kind": "new_gpu_prediction"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/evaluate/distilbert/44/suite/validation_inference_parity.json",
+    "sha256": "f8e69e3da77bee6cf993ecaff7010703cb6676112d9288e09b4986f89a82ce01",
+    "kind": "encoder_validation_inference_parity"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/evaluate/distilbert/44/suite/internal_test_predictions.csv.gz",
+    "sha256": "cdef2e42ac87fe44d2600c4ec0cc23c9b385e5b4186591922b3b8a82f4c20ae5",
+    "kind": "new_gpu_prediction"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/evaluate/roberta/42/suite/validation_inference_parity.json",
+    "sha256": "d1d4ad8720fef8706bda96ee7dcda506f50f1e2802a7c00e2c301977b9ee3ded",
+    "kind": "encoder_validation_inference_parity"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/evaluate/roberta/42/suite/internal_test_predictions.csv.gz",
+    "sha256": "0bacebb2efe071be46fae60b733f19406f5953e1eee430ebc57a9a6f8b68fe51",
+    "kind": "new_gpu_prediction"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/evaluate/roberta/43/suite/validation_inference_parity.json",
+    "sha256": "6ca9371b5fb25ef73d8e5dbcbccf25f346e606e9d3882d4eb4d6f5982bce4e01",
+    "kind": "encoder_validation_inference_parity"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/evaluate/roberta/43/suite/internal_test_predictions.csv.gz",
+    "sha256": "5b230fa10d6ef15c00c1079acecf5b300e419ff2c0fc8cac52eea42e2f2b6d2c",
+    "kind": "new_gpu_prediction"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/evaluate/roberta/44/suite/validation_inference_parity.json",
+    "sha256": "73aefb9c341aeb83a0c0fb35c1f373c5da6630edb40814067e2be5db2d1deba5",
+    "kind": "encoder_validation_inference_parity"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/evaluate/roberta/44/suite/internal_test_predictions.csv.gz",
+    "sha256": "d341bb19338c3472eb628eed2c0630fc8d777677aea9a93a376fb23c3b063a84",
+    "kind": "new_gpu_prediction"
+  },
+  {
+    "path": "experiments/tfidf_revision_v1/budget_10000/seed_42/internal_test_predictions.csv.gz",
+    "sha256": "9c7bf6743a83eaf590439992c8cb3361e08dca3df2bd94d607bb8e87e009ff25",
+    "kind": "existing_corrected_tfidf_prediction"
+  },
+  {
+    "path": "experiments/tfidf_revision_v1/budget_10000/seed_43/internal_test_predictions.csv.gz",
+    "sha256": "698921a99477006962558a5f1392de831b428b1dbf04040af613002494ea1ccc",
+    "kind": "existing_corrected_tfidf_prediction"
+  },
+  {
+    "path": "experiments/tfidf_revision_v1/budget_10000/seed_44/internal_test_predictions.csv.gz",
+    "sha256": "9d3b5034c6e6104ed774de6e2eaedacb0b9eaceb67fb877fbf8c8dfe677de791",
+    "kind": "existing_corrected_tfidf_prediction"
+  },
+  {
+    "path": "experiments/tfidf_revision_v1/budget_full/seed_42/internal_test_predictions.csv.gz",
+    "sha256": "68833ea3e1d63c365361d99ab538f045f39acf3e05f3af0597a9f406865eea59",
+    "kind": "existing_corrected_tfidf_prediction"
+  },
+  {
+    "path": "experiments/tfidf_revision_v1/budget_full/seed_43/internal_test_predictions.csv.gz",
+    "sha256": "f51799923256ce25e3a21f78b17f3b3ff42253fa912f5d45af6124a635e5abfd",
+    "kind": "existing_corrected_tfidf_prediction"
+  },
+  {
+    "path": "experiments/tfidf_revision_v1/budget_full/seed_44/internal_test_predictions.csv.gz",
+    "sha256": "14c24dc774347a60c758db386e65d13fcdc73dbb29bd16964197f439c47b786e",
+    "kind": "existing_corrected_tfidf_prediction"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/long-input/qwen/base/chars1500_tokens2048/internal_test_predictions.csv.gz",
+    "sha256": "773a350e6e8337e309faf0a37227d008549270a345005fe57df3f403c6089d8f",
+    "kind": "new_gpu_prediction"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/long-input/qwen/42/chars1500_tokens2048/internal_test_predictions.csv.gz",
+    "sha256": "98d83c1b77cc920494c09d1d5c51135ce853a3c330ab0c7b69828fd1a26c1cb3",
+    "kind": "new_gpu_prediction"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/long-input/qwen/43/chars1500_tokens2048/internal_test_predictions.csv.gz",
+    "sha256": "38bf6a904c995c2efd88c68664c9425d7a539d27bef3cd17fa79e60f286cf204",
+    "kind": "new_gpu_prediction"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/long-input/qwen/44/chars1500_tokens2048/internal_test_predictions.csv.gz",
+    "sha256": "859fb8a4d5c9f7d473b8c44a6ebc6f1e90eea64f2f51f76722c7884f5ecd8e38",
+    "kind": "new_gpu_prediction"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/long-input/llama/base/chars1500_tokens2048/internal_test_predictions.csv.gz",
+    "sha256": "00fb8d3c87513cba64feee0da0548c8169c56a9f71408130735f79ba307abf7c",
+    "kind": "new_gpu_prediction"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/long-input/llama/42/chars1500_tokens2048/internal_test_predictions.csv.gz",
+    "sha256": "8edcea8dc230a3e7b64e913462b9152e4bd03ea22ca17e35df29469afa6b25bd",
+    "kind": "new_gpu_prediction"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/long-input/llama/43/chars1500_tokens2048/internal_test_predictions.csv.gz",
+    "sha256": "3f264a69a3a5cacf6dc88e541f2d0a9d2a119121e40fe9a41c6bdc55785bd98e",
+    "kind": "new_gpu_prediction"
+  },
+  {
+    "path": "experiments/gpu_revision_v1/evaluation/long-input/llama/44/chars1500_tokens2048/internal_test_predictions.csv.gz",
+    "sha256": "57a30cd2f6e3a45fcf1b570541db08ad8887de09ac91f09600063421154944e1",
+    "kind": "new_gpu_prediction"
+  }
+]

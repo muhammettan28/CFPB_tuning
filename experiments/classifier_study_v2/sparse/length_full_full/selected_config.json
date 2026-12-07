@@ -1,0 +1,33 @@
+{
+  "candidate_id": 38,
+  "case": {
+    "chars": null,
+    "comparison": "input_length",
+    "id": "length_full_full",
+    "selection": "full"
+  },
+  "config": {
+    "C": 1.0,
+    "class_weight": null,
+    "max_features": 200000,
+    "min_df": 2,
+    "ngram_max": 2
+  },
+  "evaluation_input_chars": null,
+  "fitting_input_chars": null,
+  "plan_sha256": "96cc5831bb339947f76d782c47573ff23aacb0976fa03160a2bba75548642217",
+  "reused_control_configuration": null,
+  "search_elapsed_seconds": 827.6644460069947,
+  "test_opened_during_search": false,
+  "train_rows": 120502,
+  "validation_metrics": {
+    "accuracy": 0.873,
+    "macro_f1": 0.8413003430867139,
+    "n": 2000,
+    "weighted_f1": 0.8698337808707441
+  },
+  "validation_predictions_sha256": "7d5556f2e4e60f96e2bec588d40491fe1a1c330ebcb0979784eaeb666f26f8c0",
+  "validation_rows": 2000,
+  "validation_search_sha256": "681caa3fc6b72b279f5108f4b70e99bf11986c78081c862825906edb0a158ea2",
+  "vocabulary_fit_on_training_only": true
+}

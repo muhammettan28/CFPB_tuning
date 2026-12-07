@@ -1,0 +1,9 @@
+{
+  "controlled_latency": false,
+  "desktop_memory_limits_mib": {
+    "/usr/bin/transmission-gtk": 64,
+    "/usr/bin/warp-terminal": 512,
+    "/usr/bin/wordcraft": 512
+  },
+  "processes": []
+}

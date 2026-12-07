@@ -1,0 +1,16 @@
+{
+  "controlled_latency": false,
+  "desktop_memory_limits_mib": {
+    "/usr/bin/transmission-gtk": 64,
+    "/usr/bin/warp-terminal": 512,
+    "/usr/bin/wordcraft": 512
+  },
+  "processes": [
+    {
+      "permitted_desktop_context": true,
+      "pid": 94339,
+      "process": "/usr/bin/wordcraft",
+      "used_memory_mib": "209"
+    }
+  ]
+}

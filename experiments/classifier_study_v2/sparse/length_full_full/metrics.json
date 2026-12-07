@@ -1,0 +1,57 @@
+{
+  "accuracy": 0.881578947368421,
+  "case_id": "length_full_full",
+  "chars": null,
+  "classification_report": {
+    "accuracy": 0.881578947368421,
+    "credit_card": {
+      "f1-score": 0.8006802721088435,
+      "precision": 0.813969571230982,
+      "recall": 0.7878179384203481,
+      "support": 1494.0
+    },
+    "credit_reporting": {
+      "f1-score": 0.9263666149336093,
+      "precision": 0.9129843643779741,
+      "recall": 0.9401470073503675,
+      "support": 8571.0
+    },
+    "debt_collection": {
+      "f1-score": 0.7754721380275122,
+      "precision": 0.8132029339853301,
+      "recall": 0.7410873440285205,
+      "support": 2244.0
+    },
+    "macro avg": {
+      "f1-score": 0.848203130957572,
+      "precision": 0.8556468266955042,
+      "recall": 0.8416544811735627,
+      "support": 15428.0
+    },
+    "mortgages_and_loans": {
+      "f1-score": 0.8599060513954131,
+      "precision": 0.86781929726715,
+      "recall": 0.8521358159912377,
+      "support": 1826.0
+    },
+    "retail_banking": {
+      "f1-score": 0.8785905783224818,
+      "precision": 0.870257966616085,
+      "recall": 0.8870843000773395,
+      "support": 1293.0
+    },
+    "weighted avg": {
+      "f1-score": 0.8803778926937587,
+      "precision": 0.8799564751108504,
+      "recall": 0.881578947368421,
+      "support": 15428.0
+    }
+  },
+  "fit_seconds": 37.267996456997935,
+  "macro_f1": 0.848203130957572,
+  "n": 15428,
+  "optimization_seed": 42,
+  "train_rows": 120502,
+  "validation_rows": 2000,
+  "weighted_f1": 0.8803778926937587
+}

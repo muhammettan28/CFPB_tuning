@@ -1,0 +1,46 @@
+{
+  "completed": true,
+  "completed_utc": "2026-11-30T14:02:32.147354+00:00",
+  "files_sha256": {
+    "base_snapshot_files.sha256.json": "8ed07f01d5b15e70fce4adf0dd22e65ef4e580211d00acf09288f7908c84493d",
+    "candidate_01/FIT.json": "53523b1f79f3f6f22a122e5cb11e9964f9514f7488738646f20ad810471720ae",
+    "candidate_01/validation_predictions.csv.gz": "383e45d4d09089457975630eb1188fd0aedfa1cfa5167bae36986bc53a3734d9",
+    "candidate_02/FIT.json": "4f084f6b9d9f84a7059a0c6ba4c14c84c02c35dbdb17637c40a31534cc103af9",
+    "candidate_02/model/config.json": "c953dc621cad000d7b1ff551172d16d40decb9932d942065c35d8d18b68bc914",
+    "candidate_02/model/model.safetensors": "6cc40913ee445d68b550ec09af45853fe059c76edf3a3b45799713632d2c4e71",
+    "candidate_02/model/special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+    "candidate_02/model/tokenizer.json": "435667fab0c06c165b1283ecb422497c37124f2d6a35b2ac73dc876332fc9518",
+    "candidate_02/model/tokenizer_config.json": "1f92c93d2e31974acffab86d48e80a9357acb18c68346c5472ef1d12c72d5d77",
+    "candidate_02/model/training_args.bin": "5ebfd870ef5378e4e047025fc5e373599878943f132b75433feaa6e1a1fc26d6",
+    "candidate_02/model/vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "candidate_02/validation_predictions.csv.gz": "17358633f76626a93a570a16844912e8ad33cc02fe146378cfa71db1e45d6744",
+    "candidate_03/FIT.json": "87ad844df9fa00fbc2e1276d753a3ae60d11d69277a921b50bbbc94d534b1f63",
+    "candidate_03/validation_predictions.csv.gz": "942005309f77d68ca77d4bd4febdb3624d11ad39a459c8285d52d8384b273ca0",
+    "candidate_04/FIT.json": "42cfad14e9e96b27303719b13a9bf6d0083c096a29b5491321c24a9eca8968b5",
+    "candidate_04/validation_predictions.csv.gz": "257614361415db2a90ffce98cf0841cdf7972309bcc52da8332d86bfe2679288",
+    "candidate_05/FIT.json": "e634b496fd2e3cf32afe6e858d39c5f8f9f6bb56ee1079cbadc2804b45eb0972",
+    "candidate_05/validation_predictions.csv.gz": "968c73cc9e3b421b305cd11e1c9c11633a2976f38be5c2ae3dffe33425dacbc9",
+    "candidate_06/FIT.json": "a1cd1cf20ac6a2cb814a504cb512f25498e00adbc6966e69dd70d609953c02ed",
+    "candidate_06/validation_predictions.csv.gz": "474490e8acfaf69bcde8f33888006e27247d98281b39e060b33a0e6c78a8027b",
+    "gpu_background.json": "0da2c49a014205339035c0819ef2a682054e9618bbaf0f558fdba7119879874e",
+    "pip_freeze.txt": "6557568c527455488f544be25f307407998818c9bc0c115cfbccb1d30858d2dc",
+    "run_metadata.json": "f473cc74428bed1f0a3d248b2e05776b5bbdf1852ff49eed057c6c9aca280aa1",
+    "runtime.json": "c8adc1342ba467f13c4901d8b5bdefb418137f37410e7fdea440987689c8a322",
+    "selected_config.json": "a8746dc33c40bc82a82152caab7647a96836b2f45e01ac19538f9631a68b2d12",
+    "selected_config.sha256": "6618519e6386f65dfbdd4c3e6208ac9fe58e688fd0d655ff37b83dd3c27bae20",
+    "train_selection_manifest.csv": "b027701cf33d543d9b1b00d1f0135b13f0bb3595ad7e38aaa8ed42f0b2c20f80",
+    "validation_selection_manifest.csv": "4f75a458ba807c8bc1ce46283dffde90f91a71d3dd0f45c2a25d6852f089835b"
+  },
+  "identity": {
+    "action": "encoder-search",
+    "case": {
+      "chars": null,
+      "comparison": "input_length",
+      "id": "length_full_n10000_selection42",
+      "selection": "n10000_selection42"
+    },
+    "model": "bert",
+    "optimization_seed": 42,
+    "plan_sha256": "96cc5831bb339947f76d782c47573ff23aacb0976fa03160a2bba75548642217"
+  }
+}

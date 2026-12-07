@@ -1,0 +1,76 @@
+{
+  "all_additional_fitting_selections_covered": true,
+  "artifact": {
+    "commit": "b968826d9c46dd6066d109eabc6255188de91218",
+    "repo_id": "Qwen/Qwen3-8B",
+    "snapshot": "/home/tan/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218"
+  },
+  "audit_code_sha256": "862a3fbee0c78adbbbf2e657b51e5d2068593824fdff11c1d0b665801b28902a",
+  "conditions": [
+    {
+      "condition": "chars500_tokens512",
+      "rows": {
+        "internal_test": 15428,
+        "train": 40180,
+        "validation": 2000
+      },
+      "separation": [
+        {
+          "left": "train",
+          "right": "validation",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "train",
+          "right": "internal_test",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "validation",
+          "right": "internal_test",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "train",
+          "right": "benchmark",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "validation",
+          "right": "benchmark",
+          "shared_token_keys": 0
+        }
+      ],
+      "token_clipping": {
+        "internal_test": 0,
+        "train": 0,
+        "validation": 0
+      },
+      "token_keys_spanning_internal_groups": 0
+    }
+  ],
+  "gpu_used": false,
+  "model": "qwen",
+  "neural_weights_loaded": false,
+  "old_input_key_sha256": "9ccfab8f761cfe3827c95445da8927f3943f70da7e3944eb1fb96671fa731522",
+  "output_sha256": {
+    "chars500_tokens512_internal_test.csv.gz": "0b8a4f0291ae6adf241fe3a975804b5dc3a02ebd5ff4fccf8fd13a29fd80da23",
+    "chars500_tokens512_train.csv.gz": "eb2f704ef79aa63f8fbd77f7d834eb0dce5fa2dae6915a58992aefb97388e239",
+    "chars500_tokens512_validation.csv.gz": "6a74dc854573ea4295db3bc254f47ad63256f782c6ef168cbde84f957a96158f"
+  },
+  "passed": true,
+  "plan_sha256": "96cc5831bb339947f76d782c47573ff23aacb0976fa03160a2bba75548642217",
+  "prior_audit_sha256": "1f64ba21e04cb4d152dea26ef11bef669c5a71053769427cce08a963190f1c7f",
+  "prompt_code_sha256": "239916b15316dc1453c0760183c8af9c36f32956a03bfedc6fead8820d21cb74",
+  "sft_completion_boundaries_checked": true,
+  "tokenizer_files_sha256": {
+    "config.json": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+    "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+    "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "model.safetensors.index.json": "f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "transformers": "4.57.6"
+}

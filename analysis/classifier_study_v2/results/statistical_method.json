@@ -1,0 +1,27 @@
+{
+  "bootstrap_replicates": 10000,
+  "bootstrap_rng_seed": 20261020,
+  "internal_rows": 15428,
+  "internal_groups": 12099,
+  "training_membership_fixed_in_each_bootstrap": true,
+  "training_selection_uncertainty_included": false,
+  "optimization_sd_separate": true,
+  "learning_curve_optimization_seed": 42,
+  "fixed_validation_rows": 2000,
+  "equal_performance_label_target_estimated": false,
+  "full_text_baselines_common_input_with_1500_char_llms": false,
+  "multiplicity_adjusted": false,
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "sklearn": "1.6.1"
+  },
+  "sparse_controls": {
+    "additional_study_uses_matched_500_character_refits": true,
+    "supplied_source_fit_predictions_preserved_in_separate_panels": true,
+    "source_results_overwritten": false,
+    "hyperparameters_or_membership_changed_for_refit_controls": false,
+    "numerical_refit_differences_reported": true
+  }
+}

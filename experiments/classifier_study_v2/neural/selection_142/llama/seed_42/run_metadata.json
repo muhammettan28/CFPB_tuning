@@ -1,0 +1,42 @@
+{
+  "artifact": {
+    "commit": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "repo_id": "meta-llama/Llama-3.1-8B-Instruct",
+    "snapshot": "/home/tan/.cache/huggingface/hub/models--meta-llama--Llama-3.1-8B-Instruct/snapshots/0e9e39f249a16976918f6564b8830bc894c89659"
+  },
+  "code_sha256": {
+    "scripts/revision/revision_gpu_common.py": "239916b15316dc1453c0760183c8af9c36f32956a03bfedc6fead8820d21cb74",
+    "scripts/revision/run_revision_gpu.py": "fca7fae559d689b95535761a05f0620993b29cc869d89052be4f965d177ccfdb",
+    "scripts/studies/run_neural_experiments.py": "94caf704c5b5e532c55a9c6ae7ebb0d965e7a175e4ddf4ce9790af1b9a13947a"
+  },
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "gpu_state": "NVIDIA GeForce RTX 5060 Ti, 595.112.07, 16311 MiB\n",
+  "identity": {
+    "action": "qlora",
+    "case": {
+      "chars": 500,
+      "comparison": "training_selection",
+      "id": "selection_142",
+      "selection": "n10000_selection142"
+    },
+    "model": "llama",
+    "optimization_seed": 42,
+    "plan_sha256": "96cc5831bb339947f76d782c47573ff23aacb0976fa03160a2bba75548642217"
+  },
+  "input_audit_sha256": "df579b41483c3344472d61d5a7830db93ee48de7ed40856579ac6941287d2c17",
+  "started_utc": "2026-12-04T16:26:41.550250+00:00",
+  "train_csv_sha256": "ff5009b0329bdc9d50a27bd4f31eb7e926e44ca624afe4cb0a405baea9f85a02",
+  "validation_csv_sha256": "0c075284a7090e05b20165f161b41f40e5a3fdd8cd7591ce1dec0c72d9bff2d6",
+  "versions": {
+    "accelerate": "1.10.1",
+    "bitsandbytes": "0.46.1",
+    "datasets": "4.0.0",
+    "pandas": "2.2.3",
+    "peft": "0.17.1",
+    "scikit-learn": "1.6.1",
+    "torch": "2.7.1+cu128",
+    "transformers": "4.57.6",
+    "trl": "0.23.1"
+  }
+}

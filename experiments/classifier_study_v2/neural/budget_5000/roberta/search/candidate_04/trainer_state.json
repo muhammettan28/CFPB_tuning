@@ -1,0 +1,169 @@
+{
+  "best_global_step": null,
+  "best_metric": null,
+  "best_model_checkpoint": null,
+  "epoch": 3.0,
+  "eval_steps": 500,
+  "global_step": 939,
+  "is_hyper_param_search": false,
+  "is_local_process_zero": true,
+  "is_world_process_zero": true,
+  "log_history": [
+    {
+      "epoch": 0.16,
+      "grad_norm": 10.536111831665039,
+      "learning_rate": 2.526315789473684e-05,
+      "loss": 1.4169,
+      "step": 50
+    },
+    {
+      "epoch": 0.32,
+      "grad_norm": 10.414011001586914,
+      "learning_rate": 2.8639455782312924e-05,
+      "loss": 0.8985,
+      "step": 100
+    },
+    {
+      "epoch": 0.48,
+      "grad_norm": 17.79612922668457,
+      "learning_rate": 2.6938775510204084e-05,
+      "loss": 0.735,
+      "step": 150
+    },
+    {
+      "epoch": 0.64,
+      "grad_norm": 9.248351097106934,
+      "learning_rate": 2.523809523809524e-05,
+      "loss": 0.6774,
+      "step": 200
+    },
+    {
+      "epoch": 0.8,
+      "grad_norm": 17.123586654663086,
+      "learning_rate": 2.3537414965986396e-05,
+      "loss": 0.5899,
+      "step": 250
+    },
+    {
+      "epoch": 0.96,
+      "grad_norm": 9.992151260375977,
+      "learning_rate": 2.1836734693877552e-05,
+      "loss": 0.5608,
+      "step": 300
+    },
+    {
+      "epoch": 1.1184,
+      "grad_norm": 11.795022964477539,
+      "learning_rate": 2.013605442176871e-05,
+      "loss": 0.5285,
+      "step": 350
+    },
+    {
+      "epoch": 1.2784,
+      "grad_norm": 18.234148025512695,
+      "learning_rate": 1.8435374149659865e-05,
+      "loss": 0.4594,
+      "step": 400
+    },
+    {
+      "epoch": 1.4384000000000001,
+      "grad_norm": 14.889583587646484,
+      "learning_rate": 1.673469387755102e-05,
+      "loss": 0.4467,
+      "step": 450
+    },
+    {
+      "epoch": 1.5984,
+      "grad_norm": 21.609966278076172,
+      "learning_rate": 1.5034013605442175e-05,
+      "loss": 0.5046,
+      "step": 500
+    },
+    {
+      "epoch": 1.7584,
+      "grad_norm": 15.82707405090332,
+      "learning_rate": 1.3333333333333333e-05,
+      "loss": 0.5145,
+      "step": 550
+    },
+    {
+      "epoch": 1.9184,
+      "grad_norm": 25.133148193359375,
+      "learning_rate": 1.163265306122449e-05,
+      "loss": 0.4414,
+      "step": 600
+    },
+    {
+      "epoch": 2.0768,
+      "grad_norm": 7.189051151275635,
+      "learning_rate": 9.931972789115646e-06,
+      "loss": 0.4517,
+      "step": 650
+    },
+    {
+      "epoch": 2.2368,
+      "grad_norm": 7.409265995025635,
+      "learning_rate": 8.231292517006804e-06,
+      "loss": 0.3584,
+      "step": 700
+    },
+    {
+      "epoch": 2.3968,
+      "grad_norm": 8.516934394836426,
+      "learning_rate": 6.530612244897959e-06,
+      "loss": 0.4115,
+      "step": 750
+    },
+    {
+      "epoch": 2.5568,
+      "grad_norm": 16.479490280151367,
+      "learning_rate": 4.829931972789116e-06,
+      "loss": 0.3009,
+      "step": 800
+    },
+    {
+      "epoch": 2.7168,
+      "grad_norm": 7.02040433883667,
+      "learning_rate": 3.163265306122449e-06,
+      "loss": 0.3651,
+      "step": 850
+    },
+    {
+      "epoch": 2.8768000000000002,
+      "grad_norm": 13.554808616638184,
+      "learning_rate": 1.4625850340136056e-06,
+      "loss": 0.3698,
+      "step": 900
+    },
+    {
+      "epoch": 3.0,
+      "step": 939,
+      "total_flos": 612851488450368.0,
+      "train_loss": 0.5473817453597681,
+      "train_runtime": 79.5445,
+      "train_samples_per_second": 188.574,
+      "train_steps_per_second": 11.805
+    }
+  ],
+  "logging_steps": 50,
+  "max_steps": 939,
+  "num_input_tokens_seen": 0,
+  "num_train_epochs": 3,
+  "save_steps": 500,
+  "stateful_callbacks": {
+    "TrainerControl": {
+      "args": {
+        "should_epoch_stop": false,
+        "should_evaluate": false,
+        "should_log": false,
+        "should_save": false,
+        "should_training_stop": false
+      },
+      "attributes": {}
+    }
+  },
+  "total_flos": 612851488450368.0,
+  "train_batch_size": 4,
+  "trial_name": null,
+  "trial_params": null
+}

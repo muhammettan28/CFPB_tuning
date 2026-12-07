@@ -1,0 +1,11 @@
+{
+  "batch_size": 16,
+  "final_test_read_before_check": false,
+  "fp16_autocast": true,
+  "pad_to_multiple_of": 8,
+  "passed": true,
+  "prediction_differences": 0,
+  "reference": "experiments/classifier_study_v2/neural/budget_25000/roberta/search/candidate_02/validation_predictions.csv.gz",
+  "reference_sha256": "df1d731684a6f35111383ce2bea5208d351d90c90d5ad1c428ce59100d077dda",
+  "validation_rows": 2000
+}

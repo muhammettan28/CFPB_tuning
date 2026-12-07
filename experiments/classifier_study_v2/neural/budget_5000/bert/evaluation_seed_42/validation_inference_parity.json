@@ -1,0 +1,11 @@
+{
+  "batch_size": 16,
+  "final_test_read_before_check": false,
+  "fp16_autocast": true,
+  "pad_to_multiple_of": 8,
+  "passed": true,
+  "prediction_differences": 0,
+  "reference": "experiments/classifier_study_v2/neural/budget_5000/bert/search/candidate_04/validation_predictions.csv.gz",
+  "reference_sha256": "8f6a96ef3e190bfb964916763e8a982e0f958a352fa09ab6cd280c76fbdaa0a2",
+  "validation_rows": 2000
+}

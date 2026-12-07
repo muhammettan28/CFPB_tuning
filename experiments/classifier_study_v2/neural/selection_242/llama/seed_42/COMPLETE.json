@@ -1,0 +1,35 @@
+{
+  "completed": true,
+  "completed_utc": "2026-12-05T17:00:38.646860+00:00",
+  "files_sha256": {
+    "FIT.json": "7e17e7d4db86f242444ab577ef715a69eb0a21126f66da9dd7f2ee917e2f7c1c",
+    "base_snapshot_files.sha256.json": "4a550708347868fc3f15a0aee3c67c37bed64c9363aac36d025c2dd347cb7f7d",
+    "best_adapter/README.md": "eb9ebf64ed57c42683d5ebd9de08c1cab1a942b5e543bf1eaf0005222b7019a8",
+    "best_adapter/adapter_config.json": "a5b559b17c5ecf56cd49a2127f6f25deace88f18a874fe5b72508ca73ab5c547",
+    "best_adapter/adapter_model.safetensors": "b4cd3e4c46eb7a49fd7e1a5bb7281dad7f1b4c1490b81e908454cb484f6896fe",
+    "best_adapter/chat_template.jinja": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65",
+    "best_adapter/special_tokens_map.json": "1b1835caa5b4d70acaa210fa222b0036f1882f9525c4660fd4810fb3e1e40ff8",
+    "best_adapter/tokenizer.json": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+    "best_adapter/tokenizer_config.json": "a6c116761af9f371c68fd4a2da6e3cf6b3a4b41148f38eca4047aecfccdb6403",
+    "best_adapter/training_args.bin": "42e1dd34bc7192a1b12a37b5cf1308672b5a67f0293d6f985940a0697da98c4d",
+    "gpu_background.json": "88b97721d8ed100c5e3316aca29b8c01fb065c6c5aa56d00b4d4bb0e53c33a69",
+    "pip_freeze.txt": "6557568c527455488f544be25f307407998818c9bc0c115cfbccb1d30858d2dc",
+    "run_metadata.json": "1a8958bef9490adbf06b3daa4bb79606e6f49608554400c9f1756bd89c32390d",
+    "runtime.json": "192954d8bfa2d660198e88c813cbf3648864f57b2de2a128c2a29e596c88f31d",
+    "train_selection_manifest.csv": "9a06ba765722c92599be9dbb6ec50454ec2755d05582eb65f7807bb43b56c232",
+    "trainer_state.json": "18e5da166886a3d2d751640310ffa967bce0f2e0ff4d2b0bcdb636f67fe09f63",
+    "validation_selection_manifest.csv": "4f75a458ba807c8bc1ce46283dffde90f91a71d3dd0f45c2a25d6852f089835b"
+  },
+  "identity": {
+    "action": "qlora",
+    "case": {
+      "chars": 500,
+      "comparison": "training_selection",
+      "id": "selection_242",
+      "selection": "n10000_selection242"
+    },
+    "model": "llama",
+    "optimization_seed": 42,
+    "plan_sha256": "96cc5831bb339947f76d782c47573ff23aacb0976fa03160a2bba75548642217"
+  }
+}

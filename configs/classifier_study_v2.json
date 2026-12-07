@@ -1,0 +1,617 @@
+{
+  "base_protocol_sha256": "89fd382208515e946ab2a941d07809cec8b9fc659d554048f008cf2dea225d0f",
+  "input_length": {
+    "common_long_chars": 1500,
+    "encoder_fit_and_evaluation_same_length": true,
+    "encoder_max_tokens": 512,
+    "encoder_optimization_seeds": [
+      42,
+      43,
+      44
+    ],
+    "encoder_validation_grid_source": "configs/gpu_revision_v1.json",
+    "exact_tokenizer_separation_audit_required_before_new_neural_fitting": true,
+    "full_text_baselines_separate_from_common_1500_comparison": true,
+    "full_text_encoder_token_cap": 512,
+    "full_text_sparse_no_character_or_token_cap": true,
+    "llm_existing_long_condition": "chars1500_tokens2048",
+    "llm_long_condition_changes_inference_only": true
+  },
+  "internal_test_path": "dataset/revision_v1/internal_test.csv",
+  "labels": [
+    "retail_banking",
+    "credit_reporting",
+    "credit_card",
+    "mortgages_and_loans",
+    "debt_collection"
+  ],
+  "learning_curve": {
+    "additional_seeds_per_size": 1,
+    "methods": [
+      "tfidf",
+      "bert",
+      "distilbert",
+      "roberta",
+      "qwen",
+      "llama"
+    ],
+    "original_10000_anchor_optimization_seed": 42,
+    "original_three_optimization_refits_shown_separately": true,
+    "selection_seed": 42,
+    "sizes": [
+      1000,
+      5000,
+      10000,
+      25000
+    ]
+  },
+  "optimization_seed": 42,
+  "prepare_code_sha256": "52855bb81b2fb87565de50128877a753c1bedd8e6e32ca1e33c0499dc02b9ce5",
+  "protected_sources": {
+    "analysis/revision_v1/internal_test_manifest.csv": "002beef9c188e8ac951703a9d859ee2991cfd9dbf653a10e441fec113c625446",
+    "analysis/revision_v1/protocol.json": "89fd382208515e946ab2a941d07809cec8b9fc659d554048f008cf2dea225d0f",
+    "analysis/revision_v1/role_assignment_manifest.csv": "21b3a5813b656a316fb3c5fcf6e491aeeef72a63f7609561e23c3ca2d9ab8587",
+    "dataset/revision_v1/internal_test.csv": "720aa95f8bbb730c0db33c9761e56a8d7ecf61444cd363839483ec7a6ba8b747",
+    "dataset/revision_v1/validation_2000.csv": "0c075284a7090e05b20165f161b41f40e5a3fdd8cd7591ce1dec0c72d9bff2d6"
+  },
+  "schema": "classifier_study_v2",
+  "scope": "Additional retrospective comparisons on the unchanged internal evaluation cohort. No data-source or prospective generalisation claim. No target-performance label requirement is estimated.",
+  "selections": {
+    "full": {
+      "class_counts": {
+        "credit_card": 11891,
+        "credit_reporting": 65750,
+        "debt_collection": 17823,
+        "mortgages_and_loans": 14696,
+        "retail_banking": 10342
+      },
+      "path": "dataset/revision_v1/train.csv",
+      "rows": 120502,
+      "selection_seed": null,
+      "sha256": "08659ca8f1d863e9818e23ed4319ce755fc56e33dbf0710b515ffff06795a124"
+    },
+    "n10000_selection142": {
+      "class_counts": {
+        "credit_card": 987,
+        "credit_reporting": 5456,
+        "debt_collection": 1479,
+        "mortgages_and_loans": 1220,
+        "retail_banking": 858
+      },
+      "path": "dataset/classifier_study_v2/train_n10000_selection142.csv",
+      "rows": 10000,
+      "selected_groups": 9101,
+      "selection_seed": 142,
+      "sha256": "ff5009b0329bdc9d50a27bd4f31eb7e926e44ca624afe4cb0a405baea9f85a02"
+    },
+    "n10000_selection242": {
+      "class_counts": {
+        "credit_card": 987,
+        "credit_reporting": 5456,
+        "debt_collection": 1479,
+        "mortgages_and_loans": 1220,
+        "retail_banking": 858
+      },
+      "path": "dataset/classifier_study_v2/train_n10000_selection242.csv",
+      "rows": 10000,
+      "selected_groups": 9066,
+      "selection_seed": 242,
+      "sha256": "9650b25873a44f850cafbefdaa599f8e47d45763815b5ea1582a0834c4c3ec65"
+    },
+    "n10000_selection42": {
+      "class_counts": {
+        "credit_card": 987,
+        "credit_reporting": 5456,
+        "debt_collection": 1479,
+        "mortgages_and_loans": 1220,
+        "retail_banking": 858
+      },
+      "path": "dataset/revision_v1/train_10000.csv",
+      "rows": 10000,
+      "selected_groups": 9090,
+      "selection_seed": 42,
+      "sha256": "95a12b37581f02759bf439f12360956f46cfe01092f066fae93c0eae4739e19c"
+    },
+    "n1000_selection42": {
+      "class_counts": {
+        "credit_card": 99,
+        "credit_reporting": 545,
+        "debt_collection": 148,
+        "mortgages_and_loans": 122,
+        "retail_banking": 86
+      },
+      "path": "dataset/classifier_study_v2/train_n1000_selection42.csv",
+      "rows": 1000,
+      "selected_groups": 958,
+      "selection_seed": 42,
+      "sha256": "8ceaecf24f8b5068b35bd9505fe2c5736c021523011eced10cdffe3a74826bfc"
+    },
+    "n25000_selection42": {
+      "class_counts": {
+        "credit_card": 2467,
+        "credit_reporting": 13640,
+        "debt_collection": 3698,
+        "mortgages_and_loans": 3049,
+        "retail_banking": 2146
+      },
+      "path": "dataset/classifier_study_v2/train_n25000_selection42.csv",
+      "rows": 25000,
+      "selected_groups": 21849,
+      "selection_seed": 42,
+      "sha256": "eceb03fd1a54f8c65ef17bebd1539b04c97f075d60ce3d79700f9d188f29c051"
+    },
+    "n5000_selection42": {
+      "class_counts": {
+        "credit_card": 493,
+        "credit_reporting": 2728,
+        "debt_collection": 740,
+        "mortgages_and_loans": 610,
+        "retail_banking": 429
+      },
+      "path": "dataset/classifier_study_v2/train_n5000_selection42.csv",
+      "rows": 5000,
+      "selected_groups": 4664,
+      "selection_seed": 42,
+      "sha256": "e8374064057e480863c24255e820e8376ce56c4109bb83ad9d93896e2df017f5"
+    }
+  },
+  "sparse_cases": [
+    {
+      "chars": 500,
+      "comparison": "learning_curve",
+      "id": "budget_1000",
+      "selection": "n1000_selection42"
+    },
+    {
+      "chars": 500,
+      "comparison": "learning_curve",
+      "id": "budget_5000",
+      "selection": "n5000_selection42"
+    },
+    {
+      "chars": 500,
+      "comparison": "learning_curve",
+      "id": "budget_25000",
+      "selection": "n25000_selection42"
+    },
+    {
+      "chars": 500,
+      "comparison": "training_selection",
+      "id": "selection_142",
+      "selection": "n10000_selection142"
+    },
+    {
+      "chars": 500,
+      "comparison": "training_selection",
+      "id": "selection_242",
+      "selection": "n10000_selection242"
+    },
+    {
+      "chars": 1500,
+      "comparison": "input_length",
+      "id": "length_1500_n10000_selection42",
+      "selection": "n10000_selection42"
+    },
+    {
+      "chars": null,
+      "comparison": "input_length",
+      "id": "length_full_n10000_selection42",
+      "selection": "n10000_selection42"
+    },
+    {
+      "chars": 1500,
+      "comparison": "input_length",
+      "id": "length_1500_full",
+      "selection": "full"
+    },
+    {
+      "chars": null,
+      "comparison": "input_length",
+      "id": "length_full_full",
+      "selection": "full"
+    },
+    {
+      "chars": 500,
+      "comparison": "environment_control",
+      "existing_selected_config": "experiments/tfidf_revision_v1/budget_10000/selected_config.json",
+      "id": "control_500_n10000_selection42",
+      "selection": "n10000_selection42"
+    },
+    {
+      "chars": 500,
+      "comparison": "environment_control",
+      "existing_selected_config": "experiments/tfidf_revision_v1/budget_full/selected_config.json",
+      "id": "control_500_full",
+      "selection": "full"
+    }
+  ],
+  "sparse_search": {
+    "budgets": [
+      "10000",
+      "full"
+    ],
+    "candidates_per_budget": 48,
+    "determinism_note": "lbfgs ignores random_state; with fixed data these three seed-labelled refits are determinism checks, not independent stochastic runs. Report identical-score SD=0 transparently; do not manufacture training variability.",
+    "final_evaluation": "Write selected config after validation search for each budget, before opening any test/legacy CSV for prediction. No selection on final metrics.",
+    "grid": [
+      {
+        "C": 0.25,
+        "class_weight": null,
+        "max_features": 50000,
+        "min_df": 2,
+        "ngram_max": 1
+      },
+      {
+        "C": 0.25,
+        "class_weight": "balanced",
+        "max_features": 50000,
+        "min_df": 2,
+        "ngram_max": 1
+      },
+      {
+        "C": 1.0,
+        "class_weight": null,
+        "max_features": 50000,
+        "min_df": 2,
+        "ngram_max": 1
+      },
+      {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "max_features": 50000,
+        "min_df": 2,
+        "ngram_max": 1
+      },
+      {
+        "C": 4.0,
+        "class_weight": null,
+        "max_features": 50000,
+        "min_df": 2,
+        "ngram_max": 1
+      },
+      {
+        "C": 4.0,
+        "class_weight": "balanced",
+        "max_features": 50000,
+        "min_df": 2,
+        "ngram_max": 1
+      },
+      {
+        "C": 0.25,
+        "class_weight": null,
+        "max_features": 50000,
+        "min_df": 5,
+        "ngram_max": 1
+      },
+      {
+        "C": 0.25,
+        "class_weight": "balanced",
+        "max_features": 50000,
+        "min_df": 5,
+        "ngram_max": 1
+      },
+      {
+        "C": 1.0,
+        "class_weight": null,
+        "max_features": 50000,
+        "min_df": 5,
+        "ngram_max": 1
+      },
+      {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "max_features": 50000,
+        "min_df": 5,
+        "ngram_max": 1
+      },
+      {
+        "C": 4.0,
+        "class_weight": null,
+        "max_features": 50000,
+        "min_df": 5,
+        "ngram_max": 1
+      },
+      {
+        "C": 4.0,
+        "class_weight": "balanced",
+        "max_features": 50000,
+        "min_df": 5,
+        "ngram_max": 1
+      },
+      {
+        "C": 0.25,
+        "class_weight": null,
+        "max_features": 200000,
+        "min_df": 2,
+        "ngram_max": 1
+      },
+      {
+        "C": 0.25,
+        "class_weight": "balanced",
+        "max_features": 200000,
+        "min_df": 2,
+        "ngram_max": 1
+      },
+      {
+        "C": 1.0,
+        "class_weight": null,
+        "max_features": 200000,
+        "min_df": 2,
+        "ngram_max": 1
+      },
+      {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "max_features": 200000,
+        "min_df": 2,
+        "ngram_max": 1
+      },
+      {
+        "C": 4.0,
+        "class_weight": null,
+        "max_features": 200000,
+        "min_df": 2,
+        "ngram_max": 1
+      },
+      {
+        "C": 4.0,
+        "class_weight": "balanced",
+        "max_features": 200000,
+        "min_df": 2,
+        "ngram_max": 1
+      },
+      {
+        "C": 0.25,
+        "class_weight": null,
+        "max_features": 200000,
+        "min_df": 5,
+        "ngram_max": 1
+      },
+      {
+        "C": 0.25,
+        "class_weight": "balanced",
+        "max_features": 200000,
+        "min_df": 5,
+        "ngram_max": 1
+      },
+      {
+        "C": 1.0,
+        "class_weight": null,
+        "max_features": 200000,
+        "min_df": 5,
+        "ngram_max": 1
+      },
+      {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "max_features": 200000,
+        "min_df": 5,
+        "ngram_max": 1
+      },
+      {
+        "C": 4.0,
+        "class_weight": null,
+        "max_features": 200000,
+        "min_df": 5,
+        "ngram_max": 1
+      },
+      {
+        "C": 4.0,
+        "class_weight": "balanced",
+        "max_features": 200000,
+        "min_df": 5,
+        "ngram_max": 1
+      },
+      {
+        "C": 0.25,
+        "class_weight": null,
+        "max_features": 50000,
+        "min_df": 2,
+        "ngram_max": 2
+      },
+      {
+        "C": 0.25,
+        "class_weight": "balanced",
+        "max_features": 50000,
+        "min_df": 2,
+        "ngram_max": 2
+      },
+      {
+        "C": 1.0,
+        "class_weight": null,
+        "max_features": 50000,
+        "min_df": 2,
+        "ngram_max": 2
+      },
+      {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "max_features": 50000,
+        "min_df": 2,
+        "ngram_max": 2
+      },
+      {
+        "C": 4.0,
+        "class_weight": null,
+        "max_features": 50000,
+        "min_df": 2,
+        "ngram_max": 2
+      },
+      {
+        "C": 4.0,
+        "class_weight": "balanced",
+        "max_features": 50000,
+        "min_df": 2,
+        "ngram_max": 2
+      },
+      {
+        "C": 0.25,
+        "class_weight": null,
+        "max_features": 50000,
+        "min_df": 5,
+        "ngram_max": 2
+      },
+      {
+        "C": 0.25,
+        "class_weight": "balanced",
+        "max_features": 50000,
+        "min_df": 5,
+        "ngram_max": 2
+      },
+      {
+        "C": 1.0,
+        "class_weight": null,
+        "max_features": 50000,
+        "min_df": 5,
+        "ngram_max": 2
+      },
+      {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "max_features": 50000,
+        "min_df": 5,
+        "ngram_max": 2
+      },
+      {
+        "C": 4.0,
+        "class_weight": null,
+        "max_features": 50000,
+        "min_df": 5,
+        "ngram_max": 2
+      },
+      {
+        "C": 4.0,
+        "class_weight": "balanced",
+        "max_features": 50000,
+        "min_df": 5,
+        "ngram_max": 2
+      },
+      {
+        "C": 0.25,
+        "class_weight": null,
+        "max_features": 200000,
+        "min_df": 2,
+        "ngram_max": 2
+      },
+      {
+        "C": 0.25,
+        "class_weight": "balanced",
+        "max_features": 200000,
+        "min_df": 2,
+        "ngram_max": 2
+      },
+      {
+        "C": 1.0,
+        "class_weight": null,
+        "max_features": 200000,
+        "min_df": 2,
+        "ngram_max": 2
+      },
+      {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "max_features": 200000,
+        "min_df": 2,
+        "ngram_max": 2
+      },
+      {
+        "C": 4.0,
+        "class_weight": null,
+        "max_features": 200000,
+        "min_df": 2,
+        "ngram_max": 2
+      },
+      {
+        "C": 4.0,
+        "class_weight": "balanced",
+        "max_features": 200000,
+        "min_df": 2,
+        "ngram_max": 2
+      },
+      {
+        "C": 0.25,
+        "class_weight": null,
+        "max_features": 200000,
+        "min_df": 5,
+        "ngram_max": 2
+      },
+      {
+        "C": 0.25,
+        "class_weight": "balanced",
+        "max_features": 200000,
+        "min_df": 5,
+        "ngram_max": 2
+      },
+      {
+        "C": 1.0,
+        "class_weight": null,
+        "max_features": 200000,
+        "min_df": 5,
+        "ngram_max": 2
+      },
+      {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "max_features": 200000,
+        "min_df": 5,
+        "ngram_max": 2
+      },
+      {
+        "C": 4.0,
+        "class_weight": null,
+        "max_features": 200000,
+        "min_df": 5,
+        "ngram_max": 2
+      },
+      {
+        "C": 4.0,
+        "class_weight": "balanced",
+        "max_features": 200000,
+        "min_df": 5,
+        "ngram_max": 2
+      }
+    ],
+    "max_iter": 2000,
+    "preprocessing": "Only training texts fit vocabulary and IDF; validation/test only transformed. Narrative[:500], lowercase, Unicode accent stripping, sublinear_tf, L2-normalized TF-IDF.",
+    "repetition_seeds": [
+      42,
+      43,
+      44
+    ],
+    "solver": "lbfgs",
+    "tol": 1e-05,
+    "validation": "Same frozen 2000 validation rows; maximise macro-F1. Ties within 1e-12: smallest candidate_id in preregistered enumeration."
+  },
+  "test_based_hyperparameter_selection": false,
+  "training_selection": {
+    "fixed_validation_rows": 2000,
+    "forced_disjoint_samples": false,
+    "independent_random_draws_allow_overlap": true,
+    "interpretation": "Variation across three independently seeded training selections; same validation set and optimization seed. Not three disjoint corpora or an estimate of all selection uncertainty.",
+    "observed_pairwise_overlaps": [
+      {
+        "left_selection_seed": 42,
+        "right_selection_seed": 142,
+        "shared_rows": 855
+      },
+      {
+        "left_selection_seed": 42,
+        "right_selection_seed": 242,
+        "shared_rows": 839
+      },
+      {
+        "left_selection_seed": 142,
+        "right_selection_seed": 242,
+        "shared_rows": 807
+      }
+    ],
+    "optimization_seed": 42,
+    "rows": 10000,
+    "seeds": [
+      42,
+      142,
+      242
+    ]
+  },
+  "validation_path": "dataset/revision_v1/validation_2000.csv"
+}

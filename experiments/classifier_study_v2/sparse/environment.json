@@ -1,0 +1,13 @@
+{
+  "code_sha256": {
+    "scripts/revision/tune_revision_tfidf.py": "ddd56011419c8a3477b9d1571541e27878b4da9fb4728d3e4551dc08766d5fae",
+    "scripts/studies/run_sparse_experiments.py": "0f5d5d0fb69de494a0587e6fb1da3dbebcf1527ace0898e4882df06add82cfd7"
+  },
+  "cpu_threads": 4,
+  "gpu_used": false,
+  "numpy": "2.5.3",
+  "pandas": "3.0.6",
+  "plan_sha256": "96cc5831bb339947f76d782c47573ff23aacb0976fa03160a2bba75548642217",
+  "python": "3.12.14",
+  "sklearn": "1.9.1"
+}

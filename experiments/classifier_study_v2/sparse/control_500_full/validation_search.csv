@@ -1,0 +1,2 @@
+candidate_id,ngram_max,max_features,min_df,C,class_weight,n,accuracy,macro_f1,weighted_f1,vocabulary_size,iterations,fit_predict_seconds
+0,2,200000,5,4.0,,2000,0.8685,0.8362903760114049,0.8663378127923154,152285,439,37.98050699400483

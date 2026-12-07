@@ -1,0 +1,162 @@
+{
+  "all_additional_fitting_selections_covered": true,
+  "artifact": {
+    "commit": "86b5e0934494bd15c9632b12f734a8a67f723594",
+    "repo_id": "google-bert/bert-base-uncased",
+    "snapshot": "/home/tan/.cache/huggingface/hub/models--google-bert--bert-base-uncased/snapshots/86b5e0934494bd15c9632b12f734a8a67f723594"
+  },
+  "audit_code_sha256": "862a3fbee0c78adbbbf2e657b51e5d2068593824fdff11c1d0b665801b28902a",
+  "conditions": [
+    {
+      "condition": "chars500_tokens512",
+      "rows": {
+        "internal_test": 15428,
+        "train": 40180,
+        "validation": 2000
+      },
+      "separation": [
+        {
+          "left": "train",
+          "right": "validation",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "train",
+          "right": "internal_test",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "validation",
+          "right": "internal_test",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "train",
+          "right": "benchmark",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "validation",
+          "right": "benchmark",
+          "shared_token_keys": 0
+        }
+      ],
+      "token_clipping": {
+        "internal_test": 0,
+        "train": 0,
+        "validation": 0
+      },
+      "token_keys_spanning_internal_groups": 0
+    },
+    {
+      "condition": "chars1500_tokens512",
+      "rows": {
+        "internal_test": 15428,
+        "train": 10000,
+        "validation": 2000
+      },
+      "separation": [
+        {
+          "left": "train",
+          "right": "validation",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "train",
+          "right": "internal_test",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "validation",
+          "right": "internal_test",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "train",
+          "right": "benchmark",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "validation",
+          "right": "benchmark",
+          "shared_token_keys": 0
+        }
+      ],
+      "token_clipping": {
+        "internal_test": 0,
+        "train": 0,
+        "validation": 0
+      },
+      "token_keys_spanning_internal_groups": 0
+    },
+    {
+      "condition": "charsfull_tokens512",
+      "rows": {
+        "internal_test": 15428,
+        "train": 10000,
+        "validation": 2000
+      },
+      "separation": [
+        {
+          "left": "train",
+          "right": "validation",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "train",
+          "right": "internal_test",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "validation",
+          "right": "internal_test",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "train",
+          "right": "benchmark",
+          "shared_token_keys": 0
+        },
+        {
+          "left": "validation",
+          "right": "benchmark",
+          "shared_token_keys": 0
+        }
+      ],
+      "token_clipping": {
+        "internal_test": 157,
+        "train": 118,
+        "validation": 21
+      },
+      "token_keys_spanning_internal_groups": 0
+    }
+  ],
+  "gpu_used": false,
+  "model": "bert",
+  "neural_weights_loaded": false,
+  "old_input_key_sha256": "da40bc369b28e3db0cc70f6f43e4ac944a0b3a066f74a678ab4f382925a81ae0",
+  "output_sha256": {
+    "chars1500_tokens512_internal_test.csv.gz": "5d9947a623d8392873c9afe3ac5acd348acbf3e134e1896d2b13ce40358dd32d",
+    "chars1500_tokens512_train.csv.gz": "ea1a6fdb0e439fb4ac09f31ee52941a337466e7088a61eb7ccd528fa79671287",
+    "chars1500_tokens512_validation.csv.gz": "44bd0b6fe6b42d5844c1f2c8cde2c8dd266e84c072f87b8326f898317c07d3db",
+    "chars500_tokens512_internal_test.csv.gz": "35b764481aabfbd576ebfeb974dec36f823232dcb2028d7c289c408b4557dd3b",
+    "chars500_tokens512_train.csv.gz": "c3ce956c12371c353cb11aa36753fbcf291cb7004ecad1ceb807550f8a883b7e",
+    "chars500_tokens512_validation.csv.gz": "adb325bb940d7464c8b9a1a397ecf711a64826f9ccd2b754d2fc515ae7defaa0",
+    "charsfull_tokens512_internal_test.csv.gz": "b89dd99375fd7aa4d75ba8d0eac70c9cb98a8c8565d95e4b991b8303a2d386b6",
+    "charsfull_tokens512_train.csv.gz": "80000e22ee1b307bc142e0954c3e50ae0195d70161d78020f404978cda45a067",
+    "charsfull_tokens512_validation.csv.gz": "33d6508836eae91137e2e2c0c6f0598c8fcd83875c9393ccdeeeb464995324fe"
+  },
+  "passed": true,
+  "plan_sha256": "96cc5831bb339947f76d782c47573ff23aacb0976fa03160a2bba75548642217",
+  "prior_audit_sha256": "de12aa73bcfce3acac4d22e57649ff7427e05b273497a13cd503852ec6a39769",
+  "prompt_code_sha256": "239916b15316dc1453c0760183c8af9c36f32956a03bfedc6fead8820d21cb74",
+  "sft_completion_boundaries_checked": false,
+  "tokenizer_files_sha256": {
+    "config.json": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+    "coreml/fill-mask/float32_model.mlpackage/Manifest.json": "4e9566ed44c3c401dada9ff243e0efbd570f9bc4e55dd7fdfb937cb23993c94c",
+    "tokenizer.json": "ce64fce797c24f68df90b40a3f74f579b336a493db14bd583fd520ea0d8c9a98",
+    "tokenizer_config.json": "a025160ef0431f1a392f6f050c1310f4c5d9fb6f275932dbccba73c4d214bf10",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "transformers": "4.57.6"
+}

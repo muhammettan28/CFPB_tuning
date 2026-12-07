@@ -11,6 +11,7 @@ hf_models/
 /ARSIV/
 /ORJ_PAPER/
 /REVISION_PAPER/
+/REVISION_PAPER2/
 /Revision.odt
 /literature/
 /ref_paper/
@@ -157,3 +158,6 @@ REVISION_PAPER.zip
 /experiments/provenance/layout_before_2026_10_26/scripts/analyze_corrected_gpu_results.py
 /experiments/provenance/layout_before_2026_10_26/scripts/analyze_ref14_baselines.py
 /experiments/provenance/layout_before_2026_10_26/scripts/analyze_revision_truncation.py
+
+# Local second-round reviewer correspondence.
+/revizyon2.txt

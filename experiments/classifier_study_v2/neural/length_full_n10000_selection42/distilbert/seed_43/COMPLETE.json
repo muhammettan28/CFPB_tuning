@@ -1,0 +1,35 @@
+{
+  "completed": true,
+  "completed_utc": "2026-11-30T14:57:13.965761+00:00",
+  "files_sha256": {
+    "FIT.json": "93976883012aecb4a387f2b611d5d1d95c59ff7c3a56c99f52ac125927fbc970",
+    "base_snapshot_files.sha256.json": "a21fe90025944634b28631812ebb2c8caea04e87420cc2193795beab759c0b10",
+    "gpu_background.json": "0da2c49a014205339035c0819ef2a682054e9618bbaf0f558fdba7119879874e",
+    "model/config.json": "0a6a8385c7ac3ca6afed026ee8a349afedc03c20976971b206591926be967fa1",
+    "model/model.safetensors": "677d6838b50811a23561f52b279faacb73a8b5ab91ea1e1a19c12942d1ab3ce6",
+    "model/special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+    "model/tokenizer.json": "435667fab0c06c165b1283ecb422497c37124f2d6a35b2ac73dc876332fc9518",
+    "model/tokenizer_config.json": "a3c9410f27554c6e26af779fd147e536c6c5f9e5cb0e6b8f38ddaa25e1b0f6af",
+    "model/training_args.bin": "7195f61e30378e291638801af31608875cc52513efac050764bd8a609c36a717",
+    "model/vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "pip_freeze.txt": "6557568c527455488f544be25f307407998818c9bc0c115cfbccb1d30858d2dc",
+    "run_metadata.json": "dd9c1d345bc819475ac5fb992d1083699305d1b417625894f7f933fecf70f6e0",
+    "runtime.json": "96f17c80aec2a977e8d08dae8ddf376a2ea1f1244af2d984e10631cec62b3bd4",
+    "train_selection_manifest.csv": "b027701cf33d543d9b1b00d1f0135b13f0bb3595ad7e38aaa8ed42f0b2c20f80",
+    "trainer_state.json": "9c07b1aee91f593e645a240a3f65b89530bb48318526ef55320d4c5be7212bb2",
+    "validation_predictions.csv.gz": "185ea2ea4b45db397634b2f60015867254748889c8d485468683e01549199c85",
+    "validation_selection_manifest.csv": "4f75a458ba807c8bc1ce46283dffde90f91a71d3dd0f45c2a25d6852f089835b"
+  },
+  "identity": {
+    "action": "encoder-refit",
+    "case": {
+      "chars": null,
+      "comparison": "input_length",
+      "id": "length_full_n10000_selection42",
+      "selection": "n10000_selection42"
+    },
+    "model": "distilbert",
+    "optimization_seed": 43,
+    "plan_sha256": "96cc5831bb339947f76d782c47573ff23aacb0976fa03160a2bba75548642217"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "artifact": {
+    "commit": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+    "repo_id": "distilbert/distilbert-base-uncased",
+    "snapshot": "/home/tan/.cache/huggingface/hub/models--distilbert--distilbert-base-uncased/snapshots/12040accade4e8a0f71eabdb258fecc2e7e948be"
+  },
+  "code_sha256": {
+    "scripts/revision/revision_gpu_common.py": "239916b15316dc1453c0760183c8af9c36f32956a03bfedc6fead8820d21cb74",
+    "scripts/revision/run_revision_gpu.py": "fca7fae559d689b95535761a05f0620993b29cc869d89052be4f965d177ccfdb",
+    "scripts/studies/run_neural_experiments.py": "14d4aa26aa6050cbd804e8e8faf45c5c3c4027be2b5c6deafae0211f11193882"
+  },
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "gpu_state": "NVIDIA GeForce RTX 5060 Ti, 595.99.02, 16311 MiB\n",
+  "identity": {
+    "action": "evaluate",
+    "case": {
+      "chars": 1500,
+      "comparison": "input_length",
+      "id": "length_1500_n10000_selection42",
+      "selection": "n10000_selection42"
+    },
+    "model": "distilbert",
+    "optimization_seed": 43,
+    "plan_sha256": "96cc5831bb339947f76d782c47573ff23aacb0976fa03160a2bba75548642217"
+  },
+  "input_audit_sha256": "768dafa56c5322db66cab27c2b1456efb6738ba63bcc3c3af9f5422baa9707d8",
+  "started_utc": "2026-11-30T15:10:55.477421+00:00",
+  "train_csv_sha256": "95a12b37581f02759bf439f12360956f46cfe01092f066fae93c0eae4739e19c",
+  "validation_csv_sha256": "0c075284a7090e05b20165f161b41f40e5a3fdd8cd7591ce1dec0c72d9bff2d6",
+  "versions": {
+    "accelerate": "1.10.1",
+    "bitsandbytes": "0.46.1",
+    "datasets": "4.0.0",
+    "pandas": "2.2.3",
+    "peft": "0.17.1",
+    "scikit-learn": "1.6.1",
+    "torch": "2.7.1+cu128",
+    "transformers": "4.57.6",
+    "trl": "0.23.1"
+  }
+}

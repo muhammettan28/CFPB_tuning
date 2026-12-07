@@ -47,6 +47,52 @@ cost summaries and the zero-shot protocol comparisons. Paired intervals conditio
 on the fitted models and fixed selections; they do not include training or
 model-selection uncertainty. Evaluation is retrospective and source-related.
 
+## Training budgets, training selections and baseline input lengths
+
+The frozen classifier study uses nested training budgets of 1k/5k/10k/25k,
+three independently seeded 10k training selections, and 500-character,
+1,500-character and full-text baseline inputs. Its plan is
+`configs/classifier_study_v2.json`; the design is documented in
+`protocols/CLASSIFIER_INPUT_BUDGET_STUDY.md`. The validation and internal-test
+memberships are unchanged. Additional conditions use the same recorded base-model
+snapshots. Curves and training-selection comparisons use optimisation seed 42;
+longer-input encoders use seeds 42/43/44. LLM longer-input predictions change
+inference text only, whereas longer-input baselines change fitting inputs too.
+Training budgets exclude the common 2,000 labelled validation records: the four
+total fitting/selection allocations are 3k/7k/12k/27k labels, and full-pool TF-IDF
+uses 122,502 labels including validation.
+
+| Evidence | Location |
+| --- | --- |
+| Additional frozen training selections | `dataset/classifier_study_v2/` |
+| Baseline searches, fits and predictions | `experiments/classifier_study_v2/` |
+| Actual input separation and clipping checks | `analysis/classifier_study_v2/pinned_input_audits/` |
+| All metrics, class tables, paired draws and source hashes | `analysis/classifier_study_v2/results/` |
+| Scientific execution and verification | `scripts/studies/` |
+
+After installing the CPU requirements above, verify these additional saved
+results without neural weights or a GPU:
+
+```bash
+CUDA_VISIBLE_DEVICES='' python scripts/studies/verify_classifier_results.py --output /tmp/cfpb-classifier-check
+```
+
+The output directory must not exist. This independently rescores saved prediction
+variants and every class, reconstructs all 10,000 paired group-bootstrap draws
+for each of the eleven panels and the joint input-length analysis, and checks
+all reported metrics and paired intervals at absolute tolerance 1e-12. It also
+writes direct QLoRA-versus-encoder contrasts at 1,500 characters. The verification
+reads scientific evidence only; no manuscript files or model registry are needed.
+
+The additional comparisons use matched 500-character numerical sparse refits.
+These differ from the primary sparse predictions on one (10k) or two (full-pool)
+test rows. `sparse_refit_controls.csv` records all metric shifts; the primary
+predictions remain preserved in separate source-fit panels. The near-zero
+Llama-versus-full-pool confidence endpoint is sensitive to this small change.
+No equivalence or non-inferiority claim follows from either interval. All
+intervals condition on fitted predictions and fixed membership; dispersion over
+three training draws is descriptive rather than a population-level interval.
+
 ## Recorded paths and source integrity
 
 Manifests retain the paths and SHA-256 values recorded during execution.

@@ -1,0 +1,26 @@
+{
+  "completed": true,
+  "completed_utc": "2026-11-30T15:12:40.024608+00:00",
+  "files_sha256": {
+    "base_snapshot_files.sha256.json": "cbf91ba60d7276cd6589d0b7a2be56216c48ff2506a6cf7b85d2480813494550",
+    "gpu_background.json": "0da2c49a014205339035c0819ef2a682054e9618bbaf0f558fdba7119879874e",
+    "internal_test_predictions.csv.gz": "71f95a4514610895919d0c1f1f2d5f134f0610024e826c69eaf62a443f4605a1",
+    "metrics.json": "39a2b9bd10013c2c4095613bf1f2657b1036c346580899f1233f4d0a2c040be1",
+    "pip_freeze.txt": "6557568c527455488f544be25f307407998818c9bc0c115cfbccb1d30858d2dc",
+    "run_metadata.json": "4afcab1d00a016a50f629c41704272aa4628b458c1d6f199bbc86eb683221cfa",
+    "runtime.json": "38fe8298da74bc4815fc15d73de3f713f4119ac559ba9faa9edfcd8e8bbfac15",
+    "validation_inference_parity.json": "0adb933784d9242847e0eb94715fa75ef78d8d8daa6285dee96320e735316c9a"
+  },
+  "identity": {
+    "action": "evaluate",
+    "case": {
+      "chars": 1500,
+      "comparison": "input_length",
+      "id": "length_1500_n10000_selection42",
+      "selection": "n10000_selection42"
+    },
+    "model": "roberta",
+    "optimization_seed": 44,
+    "plan_sha256": "96cc5831bb339947f76d782c47573ff23aacb0976fa03160a2bba75548642217"
+  }
+}

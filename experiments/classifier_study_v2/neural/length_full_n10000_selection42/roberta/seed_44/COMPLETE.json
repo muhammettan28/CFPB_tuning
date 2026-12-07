@@ -1,0 +1,36 @@
+{
+  "completed": true,
+  "completed_utc": "2026-11-30T15:06:08.922480+00:00",
+  "files_sha256": {
+    "FIT.json": "2ff171baef243c5de2cda16e1b86854a2dbedd7e2059a4528dbc2f28da754a75",
+    "base_snapshot_files.sha256.json": "cbf91ba60d7276cd6589d0b7a2be56216c48ff2506a6cf7b85d2480813494550",
+    "gpu_background.json": "0da2c49a014205339035c0819ef2a682054e9618bbaf0f558fdba7119879874e",
+    "model/config.json": "483dcef8be3c11a60e6cd1372dea2413f80d05cbb38ba4b831c215f2d27b9475",
+    "model/merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+    "model/model.safetensors": "6bc3c0bd46ed2d7ccece0423bcc56cca44203810d65d00863a803ff94108a899",
+    "model/special_tokens_map.json": "06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f",
+    "model/tokenizer.json": "1f33749d010b4d63908e5c174c341622cb45039dd73a139dcd95bd74cc7e304b",
+    "model/tokenizer_config.json": "4ea8648e4067230942ac6b32dd61328675bc99ae0a9f4cc665c30a95f0f68712",
+    "model/training_args.bin": "ded0f9f1b9b6dc229d50b336ec33bbbf1e39efafecc78a1f33a8020205e2ebb0",
+    "model/vocab.json": "ed19656ea1707df69134c4af35c8ceda2cc9860bf2c3495026153a133670ab5e",
+    "pip_freeze.txt": "6557568c527455488f544be25f307407998818c9bc0c115cfbccb1d30858d2dc",
+    "run_metadata.json": "f24dd04a336b1feedcd960dfb8888e83e55f97425a808e0d52aabc2460c1f684",
+    "runtime.json": "6cdd3ac5b0e7c5847096c47648cc4da142b912413da2237d111db39e3e9f9878",
+    "train_selection_manifest.csv": "b027701cf33d543d9b1b00d1f0135b13f0bb3595ad7e38aaa8ed42f0b2c20f80",
+    "trainer_state.json": "1038b123d241968c607c0de05e3d0a506c7742185ddb662da901952adbeb2aa9",
+    "validation_predictions.csv.gz": "6968076f13ceccc5d053dc55375050a41ac9d5ff2e6ad7502e352ae51fd8b7d3",
+    "validation_selection_manifest.csv": "4f75a458ba807c8bc1ce46283dffde90f91a71d3dd0f45c2a25d6852f089835b"
+  },
+  "identity": {
+    "action": "encoder-refit",
+    "case": {
+      "chars": null,
+      "comparison": "input_length",
+      "id": "length_full_n10000_selection42",
+      "selection": "n10000_selection42"
+    },
+    "model": "roberta",
+    "optimization_seed": 44,
+    "plan_sha256": "96cc5831bb339947f76d782c47573ff23aacb0976fa03160a2bba75548642217"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "completed": true,
+  "completed_utc": "2026-12-05T01:03:08.994250+00:00",
+  "files_sha256": {
+    "base_snapshot_files.sha256.json": "4a550708347868fc3f15a0aee3c67c37bed64c9363aac36d025c2dd347cb7f7d",
+    "gpu_background.json": "88b97721d8ed100c5e3316aca29b8c01fb065c6c5aa56d00b4d4bb0e53c33a69",
+    "internal_test_predictions.csv.gz": "b67dd6665615568be218ff0fd4cfa765e8e94c3ee03a690623463ddcf5181c7c",
+    "metrics.json": "a5ba1a334b8d57c0db0c3e34584cb7bf409d56a041499ea3498d846a1ca1ae88",
+    "pip_freeze.txt": "6557568c527455488f544be25f307407998818c9bc0c115cfbccb1d30858d2dc",
+    "prediction_cache_scope.json": "4f0f0ef779ea9920bcb3a65ddaaa982b6568998c338ebc186d134dcc51b3208d",
+    "run_metadata.json": "8d9d29b63f24196c4a706777000ac2090df1f53cafe8aa7ef2d4c1ecedf88e40",
+    "runtime.json": "5002a167cfab74bea094f1d57219a6e958f8d613ec932e24b15ad0eeca5c3768"
+  },
+  "identity": {
+    "action": "evaluate",
+    "case": {
+      "chars": 500,
+      "comparison": "training_selection",
+      "id": "selection_142",
+      "selection": "n10000_selection142"
+    },
+    "model": "llama",
+    "optimization_seed": 42,
+    "plan_sha256": "96cc5831bb339947f76d782c47573ff23aacb0976fa03160a2bba75548642217"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "completed": true,
+  "completed_utc": "2026-12-04T07:45:44.365895+00:00",
+  "files_sha256": {
+    "base_snapshot_files.sha256.json": "4a550708347868fc3f15a0aee3c67c37bed64c9363aac36d025c2dd347cb7f7d",
+    "gpu_background.json": "aa10e6d8aa260e6ca678127d5d21cd4e36d6641ddb50a78c963bb6a5f45e9369",
+    "internal_test_predictions.csv.gz": "e55faf1a45958e214db4be04bf8659a017e7a40e11b8e30ba24d0b3327fd1f8a",
+    "metrics.json": "cde932756f6c0460ac54288aed82f788f452152b052e0ef05398941b0c14480c",
+    "pip_freeze.txt": "6557568c527455488f544be25f307407998818c9bc0c115cfbccb1d30858d2dc",
+    "prediction_cache_scope.json": "4f0f0ef779ea9920bcb3a65ddaaa982b6568998c338ebc186d134dcc51b3208d",
+    "run_metadata.json": "d65ddb4ea25a5c6f8eb41056bbe5fbf0756ea39c716ea9265edd10432fb759ba",
+    "runtime.json": "4b158849292575686b891022c1bb2dcebd70bcd4e617b3fe2a40609800e08976"
+  },
+  "identity": {
+    "action": "evaluate",
+    "case": {
+      "chars": 500,
+      "comparison": "learning_curve",
+      "id": "budget_25000",
+      "selection": "n25000_selection42"
+    },
+    "model": "llama",
+    "optimization_seed": 42,
+    "plan_sha256": "96cc5831bb339947f76d782c47573ff23aacb0976fa03160a2bba75548642217"
+  }
+}

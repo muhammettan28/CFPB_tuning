@@ -1,0 +1,41 @@
+{
+  "completed": true,
+  "plan_sha256": "96cc5831bb339947f76d782c47573ff23aacb0976fa03160a2bba75548642217",
+  "analysis_code_sha256": "420149b950a0e0f4f93b77c5cff8a0489512f99e1280af6073f2e142794bdebc",
+  "panels": [
+    "budget_1000",
+    "budget_5000",
+    "budget_10000",
+    "budget_25000",
+    "budget_10000_source_fit",
+    "selection_142",
+    "selection_242",
+    "input_500_source_fit",
+    "input_500",
+    "input_1500",
+    "input_full"
+  ],
+  "files_sha256": {
+    "source_files.json": "1c6ea5f1edf07b5c1c147adc8de407679f2f4e91df449ea14c689439c3fa9675",
+    "model_metrics.csv": "0184e929045aaf2e8eb7956c062841b952d2f1f7c477eae6191f559c36cba9b1",
+    "input_length_contrasts.csv": "f5d55938d4fe1b45740482d184df134cf9748c2014e55d2c92afe51e1a515eeb",
+    "training_selection_summary.csv": "75da5e27e19b4d06184fc7cde4871b8f48eee4bf433b9c7fa779d5c2d2c49719",
+    "input_1500_bootstrap.npz": "23ab132778d4c5801156d19e3741a70f29899608ea003acccb1f4efdea82e820",
+    "input_full_bootstrap.npz": "9e26c7c170449cb040967a57479eaa136137b35194964c5ffe4df85e93c8e521",
+    "input_500_source_fit_bootstrap.npz": "22f221f1c6e3635022f3390110b4cfc26eeb6055fdd526580ed8acad82250685",
+    "budget_1000_bootstrap.npz": "e1c3500a6ff955d00819458676431fb6596816ceddcc3a20586e2a2594d3dbd5",
+    "budget_25000_bootstrap.npz": "bfd3414949fd188e1b29f7dfb8004fc0743d1eac1bba3bf4ad1c7011e0baa282",
+    "class_metrics.csv": "e62ac69689f8ea2c5647ec428ed062cccc2f102547e89b0cacbcb9cbadc0be90",
+    "statistical_method.json": "d591758af101d7536a163c5e4612d49f5363ede39895aff590542d4f38ac826d",
+    "selection_142_bootstrap.npz": "25356a8cf5a6d6cde192cf74d00bd65c0ed627d1743a941104ee483d9874713e",
+    "input_500_bootstrap.npz": "073a1eab29eb600e68f5b5b4fc4fc30ad04b5fe9b05aaf248a1f412daebe03e0",
+    "selection_242_bootstrap.npz": "a0f2a7ecadc21f56a136a478383fcbf57edd4a3baf327f9f8a010b0653928d55",
+    "budget_5000_bootstrap.npz": "3e5b1df614fca26e4e28c407c28d77a932b453f610f8b072102daa8da8cd5d34",
+    "budget_10000_source_fit_bootstrap.npz": "12999567afbb985c1bfb1bd80614d4398bd7b1806f839377f3dce100835fc6f7",
+    "sparse_refit_controls.csv": "e68f8c0eb5a7ec5c2e4b2cdeb61e71d988276f4310cfe0ba6811a78045da58c8",
+    "input_length_joint_bootstrap.npz": "bc850d6356d44c371127002896d1b11aaec2b1f5970b8e52934f90f8b6e6a3d6",
+    "paired_contrasts.csv": "c92b6a6474e25943c2b5ade532fe361c7fa119e78326b2a4ce462eabec89da36",
+    "budget_10000_bootstrap.npz": "b91be7074d2e3c9de0ee6cf8866ec3199f633c6d5fe4d54bd8ed289fd2c47ebb",
+    "per_variant_metrics.csv": "a151824a03655674512f0a487eea94ea471aaa801c6f775396ddf8eb126db223"
+  }
+}

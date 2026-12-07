@@ -1,0 +1,11 @@
+{
+  "batch_size": 16,
+  "final_test_read_before_check": false,
+  "fp16_autocast": true,
+  "pad_to_multiple_of": 8,
+  "passed": true,
+  "prediction_differences": 0,
+  "reference": "experiments/classifier_study_v2/neural/length_1500_n10000_selection42/distilbert/search/candidate_06/validation_predictions.csv.gz",
+  "reference_sha256": "89d9bf605d361aa99f9add5fea1548c9eda088a91be9a361ed6390ec9f5597f8",
+  "validation_rows": 2000
+}

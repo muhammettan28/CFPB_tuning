@@ -1,0 +1,38 @@
+{
+  "completed": true,
+  "completed_utc": "2026-11-30T23:12:55.911978+00:00",
+  "files_sha256": {
+    "FIT.json": "e09a2100ac3e8ac5bf68fe89f65a12fc30b80d5e6c972b01cdbf3f769f2ff29b",
+    "base_snapshot_files.sha256.json": "61e3f6865ba9ff4f660b4d1c4a71b048c4065355edde04c6b727442ffce2086d",
+    "best_adapter/README.md": "082a2ba39909f8f6375be91119da43e99a0da82c384199cc0875355cb592beae",
+    "best_adapter/adapter_config.json": "086a0565818c9733dd297b398983c3ca849819ef4af31942fd26b2406dd64125",
+    "best_adapter/adapter_model.safetensors": "d1772c7fcc2a9070bd05ebfdd8953845bcc7d359ad695e8d0632ac30f97afbbc",
+    "best_adapter/added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+    "best_adapter/chat_template.jinja": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+    "best_adapter/merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "best_adapter/special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+    "best_adapter/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "best_adapter/tokenizer_config.json": "443bfa629eb16387a12edbf92a76f6a6f10b2af3b53d87ba1550adfcf45f7fa0",
+    "best_adapter/training_args.bin": "7c629c561dbf8e7f0c1ccd6887ca7ea56e52896af60e18ecd3ccdfd761380a56",
+    "best_adapter/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "gpu_background.json": "0da2c49a014205339035c0819ef2a682054e9618bbaf0f558fdba7119879874e",
+    "pip_freeze.txt": "6557568c527455488f544be25f307407998818c9bc0c115cfbccb1d30858d2dc",
+    "run_metadata.json": "8b7011d46ee17d024d3aeeca66b80772b2e9d9ab2a776792cffa986625f6dc3f",
+    "runtime.json": "eee151cef1dfd09af1ea207941cd9430f625df2155306b876dfefd95ee5c0951",
+    "train_selection_manifest.csv": "822bb48a9834088082bf7279be74954a3022005102c87cf75fc92f38ed9b8df7",
+    "trainer_state.json": "f469caae267f0cfcda4b8bec554872fa4b8669556c7152ab6c09bbeb0473a657",
+    "validation_selection_manifest.csv": "4f75a458ba807c8bc1ce46283dffde90f91a71d3dd0f45c2a25d6852f089835b"
+  },
+  "identity": {
+    "action": "qlora",
+    "case": {
+      "chars": 500,
+      "comparison": "learning_curve",
+      "id": "budget_5000",
+      "selection": "n5000_selection42"
+    },
+    "model": "qwen",
+    "optimization_seed": 42,
+    "plan_sha256": "96cc5831bb339947f76d782c47573ff23aacb0976fa03160a2bba75548642217"
+  }
+}

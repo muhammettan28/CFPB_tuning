@@ -1,0 +1,47 @@
+{
+  "completed": true,
+  "completed_utc": "2026-11-30T14:31:18.595549+00:00",
+  "files_sha256": {
+    "base_snapshot_files.sha256.json": "cbf91ba60d7276cd6589d0b7a2be56216c48ff2506a6cf7b85d2480813494550",
+    "candidate_01/FIT.json": "5c89423a03f4f6e72c0a0f2b5c127abe5a21db09691767f3f0324f90ea77f3ae",
+    "candidate_01/validation_predictions.csv.gz": "4bac987d36162763b50b96f456a655c5e3b17f1f3ef0403f347ffd16b99e0051",
+    "candidate_02/FIT.json": "8ccae7ef1e78b6b1013ad4ed56c3d8aa9c585a4911c6f89763b82ede285b1f14",
+    "candidate_02/validation_predictions.csv.gz": "50d7aaec67841c9fb117dadf7e493541342a87911b73e467d6ed52dd16bab57b",
+    "candidate_03/FIT.json": "12c31edd9a2be77e458e547e3bc0b676af2a9cf2146eb2b72fa473a70aaea64c",
+    "candidate_03/validation_predictions.csv.gz": "e57211ac51d4e4c2854ae95117d21db9aa938bfe9f53eca77ebbedb66f8f045e",
+    "candidate_04/FIT.json": "ee7ee3d1293d09e066a0d71e398ca2444409558fdc2a2225373bb9af48a4ea5b",
+    "candidate_04/validation_predictions.csv.gz": "b4fe7951055fbb30280bc4a0631ede9c89056abe36bbd781b8ba9141a874569e",
+    "candidate_05/FIT.json": "e862781ea52f2b28e0ecb95e4fa852caf31318816e70e7713f8384387a768022",
+    "candidate_05/validation_predictions.csv.gz": "7a04e2f1f3c826b4b77c4bf8f2420303fb1262eea435d160cf278caccd8b4b7f",
+    "candidate_06/FIT.json": "3c2e71867b5571274406840e9e90c3aa41ff0d741dd4dce496c360133fc5363b",
+    "candidate_06/model/config.json": "483dcef8be3c11a60e6cd1372dea2413f80d05cbb38ba4b831c215f2d27b9475",
+    "candidate_06/model/merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+    "candidate_06/model/model.safetensors": "086a36c2355d7390fb6678f888abad58186e7546495f3d3164c963ad03952f90",
+    "candidate_06/model/special_tokens_map.json": "06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f",
+    "candidate_06/model/tokenizer.json": "1f33749d010b4d63908e5c174c341622cb45039dd73a139dcd95bd74cc7e304b",
+    "candidate_06/model/tokenizer_config.json": "4ea8648e4067230942ac6b32dd61328675bc99ae0a9f4cc665c30a95f0f68712",
+    "candidate_06/model/training_args.bin": "5b68ce15f62063d8414474fb803b857b3228b491596b6d311e76e6cdfb86699f",
+    "candidate_06/model/vocab.json": "ed19656ea1707df69134c4af35c8ceda2cc9860bf2c3495026153a133670ab5e",
+    "candidate_06/validation_predictions.csv.gz": "58a2a7166f12bd94eebff366fa1bdc68fc82027dead0ffd7d93062a527ff5482",
+    "gpu_background.json": "0da2c49a014205339035c0819ef2a682054e9618bbaf0f558fdba7119879874e",
+    "pip_freeze.txt": "6557568c527455488f544be25f307407998818c9bc0c115cfbccb1d30858d2dc",
+    "run_metadata.json": "e763c423e7677fecca3f144798ed1ebc8234765fc919c3c5706bcab2fb94c772",
+    "runtime.json": "04c808efa5a57ea61dc70232704d38b8400e8eb370233253187c45d4627f3d83",
+    "selected_config.json": "7ef6ea80e26561fddaff19b68a0ac52b5d98c4b47ff07ebb270dbad264a52083",
+    "selected_config.sha256": "06d109640e7333336a2860063b110cc84eb92e4f13e543310d7a3d3fab1c213c",
+    "train_selection_manifest.csv": "b027701cf33d543d9b1b00d1f0135b13f0bb3595ad7e38aaa8ed42f0b2c20f80",
+    "validation_selection_manifest.csv": "4f75a458ba807c8bc1ce46283dffde90f91a71d3dd0f45c2a25d6852f089835b"
+  },
+  "identity": {
+    "action": "encoder-search",
+    "case": {
+      "chars": null,
+      "comparison": "input_length",
+      "id": "length_full_n10000_selection42",
+      "selection": "n10000_selection42"
+    },
+    "model": "roberta",
+    "optimization_seed": 42,
+    "plan_sha256": "96cc5831bb339947f76d782c47573ff23aacb0976fa03160a2bba75548642217"
+  }
+}
